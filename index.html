@@ -1,95 +1,40 @@
 <!DOCTYPE html>
 <html lang="id">
-   <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Traivy Creation — Creative Digital Agency</title>
-      <meta
-         name="description"
-         content="Traivy Creation membantu UMKM, brand, dan personal brand membangun identitas visual, desain, konten, dan kehadiran digital yang profesional dan konsisten."
-      />
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traivy Creation — Creative Digital Agency</title>
+    <meta name="description" content="Traivy Creation membantu UMKM, brand, dan personal brand membangun identitas visual, desain, konten, dan kehadiran digital yang profesional dan konsisten." />
 
-      <!-- Open Graph -->
-      <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://traivycreation.my.id/" />
-      <meta
-         property="og:title"
-         content="Traivy Creation — Creative Digital Agency"
-      />
-      <meta
-         property="og:description"
-         content="Traivy Creation membantu UMKM, brand, dan personal brand membangun identitas visual, desain, konten, dan kehadiran digital yang profesional dan konsisten."
-      />
-      <meta
-         property="og:image"
-         content="https://traivycreation.my.id/og-image.png"
-      />
-      <meta property="og:image:width" content="1200" />
-      <meta property="og:image:height" content="630" />
-      <meta property="og:locale" content="id_ID" />
-      <meta property="og:site_name" content="Traivy Creation" />
+    <!-- Open Graph / Twitter / Favicon (disingkat) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://traivycreation.my.id/" />
+    <meta property="og:title" content="Traivy Creation — Creative Digital Agency" />
+    <meta property="og:description" content="Traivy Creation membantu UMKM, brand, dan personal brand membangun identitas visual, desain, konten, dan kehadiran digital yang profesional dan konsisten." />
+    <meta property="og:image" content="https://traivycreation.my.id/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0a0a1f" />
 
-      <!-- Twitter -->
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta
-         name="twitter:title"
-         content="Traivy Creation — Creative Digital Agency"
-      />
-      <meta
-         name="twitter:description"
-         content="Traivy Creation membantu UMKM, brand, dan personal brand membangun identitas visual, desain, konten, dan kehadiran digital yang profesional dan konsisten."
-      />
-      <meta
-         name="twitter:image"
-         content="https://traivycreation.my.id/og-image.png"
-      />
-
-      <!-- Favicon -->
-      <link rel="icon" href="/favicon.ico" sizes="any" />
-      <link
-         rel="apple-touch-icon"
-         sizes="180x180"
-         href="/apple-touch-icon.png"
-      />
-      <link
-         rel="icon"
-         type="image/png"
-         sizes="32x32"
-         href="/favicon-32x32.png"
-      />
-      <link
-         rel="icon"
-         type="image/png"
-         sizes="16x16"
-         href="/favicon-16x16.png"
-      />
-      <link rel="manifest" href="/site.webmanifest" />
-      <meta name="theme-color" content="#0a0a1f" />
-
-      <!-- Theme -->
-      <script>
-         (function () {
+    <!-- Theme -->
+    <script>
+        (function() {
             var saved = localStorage.getItem("traivy-theme");
-            var theme =
-               saved ||
-               (window.matchMedia("(prefers-color-scheme: light)").matches
-                  ? "light"
-                  : "dark");
+            var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
             document.documentElement.setAttribute("data-theme", theme);
-         })();
-      </script>
+        })();
+    </script>
 
-      <!-- Fonts -->
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-      <link
-         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-         rel="stylesheet"
-      />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-      <style>
-         /* ===== ROOT VARIABLES ===== */
-         :root {
+    <style>
+        /* ===== ROOT ===== */
+        :root {
             --bg: #0a0a1f;
             --bg-rgb: 10, 10, 31;
             --bg-soft: #12122e;
@@ -100,44 +45,21 @@
             --muted-dim: #6f6c98;
             --blob-opacity: 0.45;
             --hover-border: rgba(255, 255, 255, 0.18);
-            --hover-border-soft: rgba(255, 255, 255, 0.15);
-
             --pink: #e85bcb;
             --violet: #8b5cf6;
             --blue: #4f8cff;
             --teal: #20b8b0;
-
-            --gradient: linear-gradient(
-               135deg,
-               var(--pink) 0%,
-               var(--violet) 45%,
-               var(--blue) 75%,
-               var(--teal) 100%
-            );
-            --gradient-soft: linear-gradient(
-               135deg,
-               rgba(232, 91, 203, 0.15),
-               rgba(79, 140, 255, 0.15) 55%,
-               rgba(32, 184, 176, 0.15)
-            );
-            --gradient-card: linear-gradient(
-               145deg,
-               rgba(232, 91, 203, 0.05),
-               rgba(79, 140, 255, 0.05)
-            );
-
+            --gradient: linear-gradient(135deg, var(--pink) 0%, var(--violet) 45%, var(--blue) 75%, var(--teal) 100%);
+            --gradient-soft: linear-gradient(135deg, rgba(232, 91, 203, 0.15), rgba(79, 140, 255, 0.15) 55%, rgba(32, 184, 176, 0.15));
             --radius-lg: 28px;
             --radius-md: 18px;
             --radius-sm: 12px;
             --maxw: 1180px;
-
             --shadow-card: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
             --shadow-soft: 0 8px 30px -10px rgba(139, 92, 246, 0.3);
-
             color-scheme: dark;
-         }
-
-         [data-theme="light"] {
+        }
+        [data-theme="light"] {
             --bg: #f6f5fb;
             --bg-rgb: 246, 245, 251;
             --bg-soft: #ffffff;
@@ -148,33 +70,22 @@
             --muted-dim: #6a688a;
             --blob-opacity: 0.2;
             --hover-border: rgba(20, 15, 50, 0.18);
-            --hover-border-soft: rgba(20, 15, 50, 0.15);
             --shadow-card: 0 20px 60px -20px rgba(0, 0, 0, 0.12);
             --shadow-soft: 0 8px 30px -10px rgba(139, 92, 246, 0.2);
-            --gradient-soft: linear-gradient(
-               135deg,
-               rgba(232, 91, 203, 0.1),
-               rgba(79, 140, 255, 0.1) 55%,
-               rgba(32, 184, 176, 0.1)
-            );
-            --gradient-card: linear-gradient(
-               145deg,
-               rgba(232, 91, 203, 0.03),
-               rgba(79, 140, 255, 0.03)
-            );
+            --gradient-soft: linear-gradient(135deg, rgba(232, 91, 203, 0.1), rgba(79, 140, 255, 0.1) 55%, rgba(32, 184, 176, 0.1));
             color-scheme: light;
-         }
+        }
 
-         /* ===== RESET & BASE ===== */
-         * {
+        /* ===== RESET ===== */
+        * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-         }
-         html {
+        }
+        html {
             scroll-behavior: smooth;
-         }
-         body {
+        }
+        body {
             background: var(--bg);
             color: var(--ink);
             font-family: "Plus Jakarta Sans", sans-serif;
@@ -182,43 +93,43 @@
             line-height: 1.6;
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
-         }
-         h1,
-         h2,
-         h3,
-         h4 {
+        }
+        h1,
+        h2,
+        h3,
+        h4 {
             font-family: "Bricolage Grotesque", sans-serif;
             margin: 0;
             line-height: 1.08;
             letter-spacing: -0.01em;
-         }
-         a {
+        }
+        a {
             color: inherit;
             text-decoration: none;
-         }
-         ul {
+        }
+        ul {
             list-style: none;
             padding: 0;
             margin: 0;
-         }
-         img {
+        }
+        img {
             max-width: 100%;
             display: block;
-         }
-         button {
+        }
+        button {
             font-family: inherit;
             cursor: pointer;
             border: none;
             background: none;
-         }
-         .wrap {
+        }
+        .wrap {
             max-width: var(--maxw);
             margin: 0 auto;
             padding: 0 28px;
-         }
+        }
 
-         /* ===== UTILITY ===== */
-         .eyebrow {
+        /* ===== UTILITY ===== */
+        .eyebrow {
             font-family: "JetBrains Mono", monospace;
             font-size: 12px;
             letter-spacing: 0.14em;
@@ -228,58 +139,49 @@
             align-items: center;
             gap: 10px;
             margin-bottom: 16px;
-         }
-         .eyebrow::before {
+        }
+        .eyebrow::before {
             content: "";
             width: 24px;
             height: 2px;
             background: var(--gradient);
             border-radius: 2px;
-         }
-         .gradient-text {
+        }
+        .gradient-text {
             background: var(--gradient);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-         }
-         .reveal {
+        }
+        .reveal {
             opacity: 0;
             transform: translateY(30px);
-            transition:
-               opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
-               transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-         }
-         .reveal.is-visible {
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.is-visible {
             opacity: 1;
             transform: translateY(0);
-         }
-         .reveal-delay-1 {
+        }
+        .reveal-delay-1 {
             transition-delay: 0.1s;
-         }
-         .reveal-delay-2 {
+        }
+        .reveal-delay-2 {
             transition-delay: 0.2s;
-         }
-         .reveal-delay-3 {
+        }
+        .reveal-delay-3 {
             transition-delay: 0.3s;
-         }
-         .reveal-delay-4 {
+        }
+        .reveal-delay-4 {
             transition-delay: 0.4s;
-         }
-
-         .divider {
+        }
+        .divider {
             height: 1px;
-            background: linear-gradient(
-               90deg,
-               transparent,
-               var(--card-border) 20%,
-               var(--card-border) 80%,
-               transparent
-            );
+            background: linear-gradient(90deg, transparent, var(--card-border) 20%, var(--card-border) 80%, transparent);
             margin: 0;
-         }
+        }
 
-         /* ===== BUTTONS ===== */
-         .btn {
+        /* ===== BUTTONS ===== */
+        .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -289,62 +191,168 @@
             font-weight: 600;
             font-size: 14.5px;
             border: 1px solid transparent;
-            transition:
-               transform 0.25s ease,
-               box-shadow 0.25s ease,
-               background 0.25s ease,
-               border-color 0.25s ease;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
             white-space: nowrap;
             cursor: pointer;
             position: relative;
             overflow: hidden;
-         }
-         .btn:hover {
+        }
+        .btn:hover {
             transform: translateY(-3px);
-         }
-         .btn:focus-visible {
-            outline: 2px solid var(--teal);
-            outline-offset: 3px;
-         }
-         .btn-primary {
+        }
+        .btn-primary {
             background: var(--gradient);
             color: #0a0a1f;
             box-shadow: var(--shadow-soft);
-         }
-         .btn-primary:hover {
+        }
+        .btn-primary:hover {
             box-shadow: 0 12px 40px -12px rgba(139, 92, 246, 0.5);
-         }
-         .btn-ghost {
+        }
+        .btn-ghost {
             background: transparent;
             border-color: var(--card-border);
             color: var(--ink);
-         }
-         .btn-ghost:hover {
+        }
+        .btn-ghost:hover {
             border-color: var(--hover-border);
             background: rgba(255, 255, 255, 0.04);
-         }
-         .btn-dark {
-            background: #0a0a1f;
-            color: #f4f2fb;
-            border-color: transparent;
-         }
-         .btn-dark:hover {
-            background: #1a1a3a;
-         }
-         .btn-outline-light {
-            background: transparent;
-            border-color: rgba(255, 255, 255, 0.3);
-            color: #fff;
-         }
-         .btn-outline-light:hover {
-            border-color: rgba(255, 255, 255, 0.6);
-            background: rgba(255, 255, 255, 0.06);
-         }
+        }
 
-         /* ===== THEME TOGGLE ===== */
-         .theme-toggle {
-            width: 44px;
-            height: 44px;
+        /* ===== NAVBAR (gaya Erlangga) ===== */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(var(--bg-rgb), 0.85);
+            backdrop-filter: blur(16px) saturate(1.2);
+            -webkit-backdrop-filter: blur(16px) saturate(1.2);
+            border-bottom: 1px solid var(--card-border);
+            transition: background 0.3s ease;
+        }
+        nav {
+            max-width: var(--maxw);
+            margin: 0 auto;
+            padding: 12px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+        .logo-img {
+            height: 40px;
+            width: auto;
+            object-fit: contain;
+            border-radius: 6px;
+            transition: transform 0.3s ease;
+        }
+        .logo-wrapper:hover .logo-img {
+            transform: scale(1.04);
+        }
+        .logo-text {
+            font-family: "Bricolage Grotesque", sans-serif;
+            font-weight: 800;
+            font-size: 20px;
+            color: var(--ink);
+            line-height: 1;
+        }
+        .logo-text span {
+            font-weight: 400;
+            opacity: 0.6;
+        }
+        [data-theme="light"] .logo-img {
+            filter: brightness(0.92) contrast(1.05);
+        }
+
+        /* Desktop nav links dengan dropdown */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--muted);
+        }
+        .nav-links>li {
+            position: relative;
+        }
+        .nav-links>li>a {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 0;
+            transition: color 0.2s ease;
+        }
+        .nav-links>li>a::after {
+            content: "▾";
+            font-size: 10px;
+            margin-left: 2px;
+            opacity: 0.6;
+            transition: transform 0.2s;
+        }
+        .nav-links>li>a:hover {
+            color: var(--ink);
+        }
+        .nav-links>li:hover>a::after {
+            transform: rotate(180deg);
+        }
+
+        /* Dropdown */
+        .dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 200px;
+            background: var(--card);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-sm);
+            padding: 8px 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(8px);
+            transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+            box-shadow: var(--shadow-card);
+            backdrop-filter: blur(12px);
+            background: rgba(var(--bg-rgb), 0.92);
+        }
+        .nav-links>li:hover .dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .dropdown li a {
+            display: block;
+            padding: 8px 20px;
+            font-size: 13.5px;
+            color: var(--muted);
+            transition: color 0.2s, background 0.2s;
+            border-left: 2px solid transparent;
+        }
+        .dropdown li a:hover {
+            color: var(--ink);
+            background: rgba(255, 255, 255, 0.04);
+            border-left-color: var(--violet);
+        }
+
+        /* Nav CTA */
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .nav-cta .btn {
+            padding: 10px 20px;
+            font-size: 13px;
+        }
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
             flex-shrink: 0;
             border-radius: 50%;
             border: 1px solid var(--card-border);
@@ -353,156 +361,30 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            transition:
-               border-color 0.25s ease,
-               transform 0.2s ease,
-               background 0.25s ease;
-         }
-         .theme-toggle:hover {
+            transition: border-color 0.25s ease, transform 0.2s ease, background 0.25s ease;
+        }
+        .theme-toggle:hover {
             border-color: var(--hover-border);
             transform: translateY(-2px);
-         }
-         .theme-toggle svg {
-            width: 20px;
-            height: 20px;
+        }
+        .theme-toggle svg {
+            width: 18px;
+            height: 18px;
             stroke: url(#theme-gradient);
-         }
-         .theme-toggle .icon-moon {
+        }
+        .theme-toggle .icon-moon {
             display: block;
-         }
-         .theme-toggle .icon-sun {
+        }
+        .theme-toggle .icon-sun {
             display: none;
-         }
-         [data-theme="light"] .theme-toggle .icon-moon {
+        }
+        [data-theme="light"] .theme-toggle .icon-moon {
             display: none;
-         }
-         [data-theme="light"] .theme-toggle .icon-sun {
+        }
+        [data-theme="light"] .theme-toggle .icon-sun {
             display: block;
-         }
-
-         /* ===== BLOBS ===== */
-         .blob {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(100px);
-            opacity: var(--blob-opacity);
-            pointer-events: none;
-            z-index: 0;
-         }
-         @media (prefers-reduced-motion: no-preference) {
-            .blob {
-               animation: drift 26s ease-in-out infinite;
-            }
-            .blob.b2 {
-               animation-duration: 32s;
-               animation-direction: reverse;
-            }
-            .blob.b3 {
-               animation-duration: 38s;
-            }
-         }
-         @keyframes drift {
-            0%,
-            100% {
-               transform: translate(0, 0) scale(1);
-            }
-            50% {
-               transform: translate(40px, -50px) scale(1.06);
-            }
-         }
-
-         /* ===== NAVBAR ===== */
-         header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(var(--bg-rgb), 0.78);
-            backdrop-filter: blur(16px) saturate(1.2);
-            -webkit-backdrop-filter: blur(16px) saturate(1.2);
-            border-bottom: 1px solid var(--card-border);
-            transition: background 0.3s ease;
-         }
-         nav {
-            max-width: var(--maxw);
-            margin: 0 auto;
-            padding: 10px 28px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-         }
-         .logo-wrapper {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
-         }
-         .logo-img {
-            height: 44px;
-            width: auto;
-            object-fit: contain;
-            border-radius: 8px;
-            transition: transform 0.3s ease;
-         }
-         .logo-wrapper:hover .logo-img {
-            transform: scale(1.04);
-         }
-         .logo-text {
-            font-family: "Bricolage Grotesque", sans-serif;
-            font-weight: 800;
-            font-size: 21px;
-            color: var(--ink);
-            line-height: 1;
-         }
-         .logo-text span {
-            font-weight: 400;
-            opacity: 0.65;
-         }
-         [data-theme="light"] .logo-img {
-            filter: brightness(0.92) contrast(1.05);
-         }
-
-         .nav-links {
-            display: flex;
-            gap: 32px;
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--muted);
-         }
-         .nav-links a {
-            transition: color 0.2s ease;
-            position: relative;
-         }
-         .nav-links a::after {
-            content: "";
-            position: absolute;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--gradient);
-            border-radius: 2px;
-            transition: width 0.3s ease;
-         }
-         .nav-links a:hover {
-            color: var(--ink);
-         }
-         .nav-links a:hover::after {
-            width: 100%;
-         }
-
-         .nav-cta {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-shrink: 0;
-         }
-         .nav-cta .btn {
-            padding: 10px 20px;
-            font-size: 13.5px;
-         }
-
-         .menu-toggle {
+        }
+        .menu-toggle {
             display: none;
             font-size: 26px;
             color: var(--ink);
@@ -511,123 +393,217 @@
             padding: 4px;
             cursor: pointer;
             line-height: 1;
-         }
+        }
 
-         @media (max-width: 920px) {
+        /* Mobile */
+        @media (max-width: 920px) {
             .nav-links {
-               display: none;
+                display: none;
             }
             .menu-toggle {
-               display: block;
+                display: block;
             }
             .nav-cta .btn-ghost {
-               display: none;
+                display: none;
             }
-         }
-         @media (max-width: 480px) {
+            /* mobile menu aktif via js */
+            .nav-links.mobile-open {
+                display: flex !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                gap: 0;
+                background: var(--bg);
+                padding: 16px 28px;
+                border-bottom: 1px solid var(--card-border);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            }
+            .nav-links.mobile-open>li {
+                width: 100%;
+            }
+            .nav-links.mobile-open>li>a {
+                padding: 12px 0;
+                border-bottom: 1px solid var(--card-border);
+                justify-content: space-between;
+            }
+            .nav-links.mobile-open>li>a::after {
+                content: "▾";
+            }
+            .nav-links.mobile-open .dropdown {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                background: transparent;
+                border: none;
+                padding: 0 0 8px 12px;
+                display: none;
+            }
+            .nav-links.mobile-open li:hover .dropdown {
+                display: block;
+            }
+            .nav-links.mobile-open .dropdown li a {
+                padding: 8px 12px;
+                border-left: 2px solid var(--card-border);
+            }
+        }
+        @media (max-width: 480px) {
             .logo-img {
-               height: 32px;
-            }
-            .logo-wrapper {
-               gap: 6px;
+                height: 32px;
             }
             .logo-text {
-               font-size: 17px;
+                font-size: 17px;
             }
             .logo-text span {
-               font-size: 12px;
-               display: block;
-               opacity: 0.7;
+                font-size: 12px;
+                display: block;
+                opacity: 0.7;
             }
             .nav-cta .btn {
-               padding: 8px 14px;
-               font-size: 12px;
+                padding: 8px 14px;
+                font-size: 12px;
             }
             nav {
-               padding: 8px 16px;
+                padding: 8px 16px;
             }
             .wrap {
-               padding: 0 16px;
+                padding: 0 16px;
             }
-         }
+        }
 
-         /* ===== HERO ===== */
-         .hero {
+        /* ===== HERO ===== */
+        .hero {
             position: relative;
-            padding: 100px 0 80px;
+            padding: 60px 0 80px;
             overflow: hidden;
-         }
-         .hero .blob.b1 {
+        }
+        .hero .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            opacity: var(--blob-opacity);
+            pointer-events: none;
+            z-index: 0;
+            animation: drift 26s ease-in-out infinite;
+        }
+        .hero .blob.b1 {
             width: 520px;
             height: 520px;
             background: var(--pink);
             top: -200px;
             left: -160px;
-         }
-         .hero .blob.b2 {
+        }
+        .hero .blob.b2 {
             width: 460px;
             height: 460px;
             background: var(--blue);
             top: -100px;
             right: -180px;
-         }
-         .hero .blob.b3 {
+            animation-duration: 32s;
+            animation-direction: reverse;
+        }
+        .hero .blob.b3 {
             width: 400px;
             height: 400px;
             background: var(--teal);
             bottom: -240px;
             left: 20%;
-         }
+            animation-duration: 38s;
+        }
+        @keyframes drift {
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+            50% {
+                transform: translate(40px, -50px) scale(1.06);
+            }
+        }
 
-         .hero-grid {
+        .hero-iframe-wrap {
+            position: relative;
+            z-index: 1;
+            margin-bottom: 40px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+            background: var(--card);
+            box-shadow: var(--shadow-card);
+        }
+        .hero-iframe-wrap iframe {
+            display: block;
+            width: 100%;
+            border: none;
+        }
+        .hero-iframe-wrap .canva-link {
+            display: block;
+            text-align: center;
+            padding: 12px 0;
+            background: var(--card);
+            border-top: 1px solid var(--card-border);
+            font-size: 14px;
+            color: var(--muted);
+        }
+        .hero-iframe-wrap .canva-link a {
+            color: var(--teal);
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        .hero-iframe-wrap .canva-link a:hover {
+            color: var(--ink);
+        }
+
+        .hero-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 60px;
             align-items: center;
             position: relative;
             z-index: 1;
-         }
-         .hero-content {
+        }
+        .hero-content {
             max-width: 640px;
-         }
-         .hero-content h1 {
+        }
+        .hero-content h1 {
             font-size: clamp(38px, 6vw, 68px);
             font-weight: 700;
             line-height: 1.04;
-         }
-         .hero-content .lead {
+        }
+        .hero-content .lead {
             margin-top: 22px;
             font-size: 18.5px;
             color: var(--muted);
             max-width: 520px;
             line-height: 1.7;
-         }
-         .hero-actions {
+        }
+        .hero-actions {
             margin-top: 36px;
             display: flex;
             gap: 14px;
             flex-wrap: wrap;
-         }
-         .hero-underline {
+        }
+        .hero-underline {
             position: relative;
             display: inline-block;
-         }
-         .hero-underline svg {
+        }
+        .hero-underline svg {
             position: absolute;
             left: 0;
             bottom: -8px;
             width: 100%;
             height: 14px;
-         }
+        }
 
-         /* Hero Visual */
-         .hero-visual {
+        .hero-visual {
             position: relative;
             display: flex;
             align-items: center;
             justify-content: center;
-         }
-         .hero-visual-inner {
+        }
+        .hero-visual-inner {
             position: relative;
             width: 100%;
             aspect-ratio: 1/1;
@@ -640,15 +616,15 @@
             align-items: center;
             justify-content: center;
             padding: 30px;
-         }
-         .hero-visual-inner .hero-mockup {
+        }
+        .hero-visual-inner .hero-mockup {
             width: 90%;
             height: 90%;
             object-fit: contain;
             z-index: 1;
             border-radius: 12px;
-         }
-         .hero-visual-inner::before {
+        }
+        .hero-visual-inner::before {
             content: "";
             position: absolute;
             width: 180px;
@@ -659,8 +635,8 @@
             opacity: 0.3;
             top: -60px;
             right: -60px;
-         }
-         .hero-visual-inner::after {
+        }
+        .hero-visual-inner::after {
             content: "";
             position: absolute;
             width: 160px;
@@ -671,10 +647,9 @@
             opacity: 0.25;
             bottom: -60px;
             left: -60px;
-         }
+        }
 
-         /* floating mini cards */
-         .float-card {
+        .float-card {
             position: absolute;
             background: var(--card);
             border: 1px solid var(--card-border);
@@ -689,99 +664,102 @@
             z-index: 2;
             backdrop-filter: blur(8px);
             background: rgba(var(--bg-rgb), 0.7);
-         }
-         .float-card .icon {
+        }
+        .float-card .icon {
             font-size: 18px;
-         }
-         .float-card.f1 {
+        }
+        .float-card.f1 {
             top: 8%;
             right: -8%;
             animation: floatY 6s ease-in-out infinite;
-         }
-         .float-card.f2 {
+        }
+        .float-card.f2 {
             bottom: 12%;
             left: -6%;
             animation: floatY 7s ease-in-out infinite 1s;
-         }
-         .float-card.f3 {
+        }
+        .float-card.f3 {
             bottom: 30%;
             right: -4%;
             animation: floatY 8s ease-in-out infinite 0.5s;
-         }
-         @keyframes floatY {
+        }
+        @keyframes floatY {
             0%,
             100% {
-               transform: translateY(0);
+                transform: translateY(0);
             }
             50% {
-               transform: translateY(-12px);
+                transform: translateY(-12px);
             }
-         }
+        }
 
-         @media (max-width: 920px) {
+        @media (max-width: 920px) {
             .hero-grid {
-               grid-template-columns: 1fr;
-               gap: 40px;
+                grid-template-columns: 1fr;
+                gap: 40px;
             }
             .hero-content {
-               max-width: 100%;
+                max-width: 100%;
             }
             .hero-visual-inner {
-               max-width: 400px;
-               margin: 0 auto;
+                max-width: 400px;
+                margin: 0 auto;
             }
             .float-card.f1 {
-               right: 0%;
-               top: 4%;
+                right: 0%;
+                top: 4%;
             }
             .float-card.f2 {
-               left: 0%;
-               bottom: 8%;
+                left: 0%;
+                bottom: 8%;
             }
             .float-card.f3 {
-               right: 0%;
-               bottom: 20%;
+                right: 0%;
+                bottom: 20%;
             }
-         }
-         @media (max-width: 480px) {
+        }
+        @media (max-width: 480px) {
             .hero {
-               padding: 60px 0 50px;
+                padding: 40px 0 50px;
             }
             .hero-content h1 {
-               font-size: 30px;
+                font-size: 30px;
             }
             .hero-content .lead {
-               font-size: 16px;
+                font-size: 16px;
             }
             .float-card {
-               padding: 8px 12px;
-               font-size: 11px;
+                padding: 8px 12px;
+                font-size: 11px;
             }
             .float-card .icon {
-               font-size: 14px;
+                font-size: 14px;
             }
             .float-card.f1 {
-               top: 2%;
-               right: 0%;
+                top: 2%;
+                right: 0%;
             }
             .float-card.f2 {
-               bottom: 4%;
-               left: 0%;
+                bottom: 4%;
+                left: 0%;
             }
             .float-card.f3 {
-               display: none;
+                display: none;
             }
             .hero-visual-inner {
-               max-width: 300px;
-               padding: 16px;
+                max-width: 300px;
+                padding: 16px;
             }
-         }
+            .hero-iframe-wrap {
+                margin-bottom: 24px;
+            }
+        }
 
-         /* ===== TRUST BAR ===== */
-         .trust-bar {
+        /* ===== TRUST BAR ===== */
+        .trust-bar {
             padding: 40px 0 20px;
-         }
-         .trust-bar-inner {
+        }
+        .trust-bar-inner {
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -791,104 +769,102 @@
             border-radius: var(--radius-md);
             border: 1px solid var(--card-border);
             background: var(--card);
-         }
-         .trust-item {
+        }
+        .trust-item {
             display: flex;
             align-items: center;
             gap: 14px;
-         }
-         .trust-item .num {
+        }
+        .trust-item .num {
             font-family: "Bricolage Grotesque", sans-serif;
             font-size: 28px;
             font-weight: 700;
             line-height: 1;
-         }
-         .trust-item .label {
+        }
+        .trust-item .label {
             font-size: 14px;
             color: var(--muted);
             line-height: 1.3;
-         }
-         .trust-divider {
+        }
+        .trust-divider {
             width: 1px;
             height: 40px;
             background: var(--card-border);
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .trust-bar-inner {
-               justify-content: center;
-               padding: 20px;
+                justify-content: center;
+                padding: 20px;
             }
             .trust-divider {
-               display: none;
+                display: none;
             }
             .trust-item {
-               flex: 0 0 calc(50% - 20px);
+                flex: 0 0 calc(50% - 20px);
             }
-         }
-         @media (max-width: 480px) {
+        }
+        @media (max-width: 480px) {
             .trust-item .num {
-               font-size: 22px;
+                font-size: 22px;
             }
             .trust-item .label {
-               font-size: 12px;
+                font-size: 12px;
             }
-         }
+        }
 
-         /* ===== SECTION GENERIC ===== */
-         section {
+        /* ===== SECTION GENERIC ===== */
+        section {
             position: relative;
             padding: 90px 0;
-         }
-         .section-head {
+        }
+        .section-head {
             max-width: 620px;
             margin-bottom: 48px;
-         }
-         .section-head h2 {
+        }
+        .section-head h2 {
             font-size: clamp(30px, 4vw, 44px);
             font-weight: 700;
             line-height: 1.06;
-         }
-         .section-head p {
+        }
+        .section-head p {
             margin-top: 14px;
             color: var(--muted);
             font-size: 17px;
             line-height: 1.7;
-         }
-         .section-head.center {
+        }
+        .section-head.center {
             max-width: 700px;
             margin-left: auto;
             margin-right: auto;
             text-align: center;
-         }
-         .section-head.center .eyebrow {
+        }
+        .section-head.center .eyebrow {
             justify-content: center;
-         }
+        }
 
-         /* ===== PORTFOLIO ===== */
-         .portfolio-grid {
+        /* ===== PORTFOLIO ===== */
+        .portfolio-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
-         }
-         .portfolio-card {
+        }
+        .portfolio-card {
             border-radius: var(--radius-md);
             overflow: hidden;
             background: var(--card);
             border: 1px solid var(--card-border);
-            transition:
-               transform 0.4s ease,
-               border-color 0.4s ease;
+            transition: transform 0.4s ease, border-color 0.4s ease;
             cursor: pointer;
             position: relative;
             aspect-ratio: 4/5;
             display: flex;
             flex-direction: column;
-         }
-         .portfolio-card:hover {
+        }
+        .portfolio-card:hover {
             transform: translateY(-6px);
             border-color: var(--hover-border);
-         }
-         .portfolio-card .thumb {
+        }
+        .portfolio-card .thumb {
             flex: 1;
             background: var(--gradient-soft);
             display: flex;
@@ -899,99 +875,92 @@
             position: relative;
             overflow: hidden;
             min-height: 180px;
-         }
-         .portfolio-card .thumb .overlay {
+        }
+        .portfolio-card .thumb .overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(
-               0deg,
-               rgba(0, 0, 0, 0.6) 0%,
-               transparent 60%
-            );
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, transparent 60%);
             opacity: 0;
             transition: opacity 0.4s ease;
             display: flex;
             align-items: flex-end;
             padding: 20px;
-         }
-         .portfolio-card:hover .thumb .overlay {
+        }
+        .portfolio-card:hover .thumb .overlay {
             opacity: 1;
-         }
-         .portfolio-card .thumb .overlay span {
+        }
+        .portfolio-card .thumb .overlay span {
             color: #fff;
             font-size: 14px;
             font-weight: 500;
             display: flex;
             align-items: center;
             gap: 8px;
-         }
-         .portfolio-card .thumb .overlay span::after {
+        }
+        .portfolio-card .thumb .overlay span::after {
             content: "→";
             transition: transform 0.3s ease;
-         }
-         .portfolio-card:hover .thumb .overlay span::after {
+        }
+        .portfolio-card:hover .thumb .overlay span::after {
             transform: translateX(6px);
-         }
-         .portfolio-card .info {
+        }
+        .portfolio-card .info {
             padding: 18px 20px 20px;
-         }
-         .portfolio-card .info .cat {
+        }
+        .portfolio-card .info .cat {
             font-family: "JetBrains Mono", monospace;
             font-size: 11px;
             letter-spacing: 0.08em;
             text-transform: uppercase;
             color: var(--teal);
-         }
-         .portfolio-card .info h3 {
+        }
+        .portfolio-card .info h3 {
             font-size: 17px;
             font-weight: 700;
             margin-top: 4px;
-         }
-         .portfolio-card .info p {
+        }
+        .portfolio-card .info p {
             font-size: 14px;
             color: var(--muted);
             margin-top: 4px;
-         }
-
-         @media (max-width: 900px) {
+        }
+        @media (max-width: 900px) {
             .portfolio-grid {
-               grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2, 1fr);
             }
-         }
-         @media (max-width: 560px) {
+        }
+        @media (max-width: 560px) {
             .portfolio-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
             .portfolio-card {
-               aspect-ratio: auto;
+                aspect-ratio: auto;
             }
             .portfolio-card .thumb {
-               min-height: 200px;
+                min-height: 200px;
             }
-         }
+        }
 
-         /* ===== SERVICES ===== */
-         .services-grid {
+        /* ===== SERVICES ===== */
+        .services-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
-         }
-         .service-card {
+        }
+        .service-card {
             background: var(--card);
             border: 1px solid var(--card-border);
             border-radius: var(--radius-lg);
             padding: 32px 28px;
-            transition:
-               border-color 0.3s ease,
-               transform 0.3s ease;
+            transition: border-color 0.3s ease, transform 0.3s ease;
             position: relative;
             overflow: hidden;
-         }
-         .service-card:hover {
+        }
+        .service-card:hover {
             border-color: var(--hover-border);
             transform: translateY(-4px);
-         }
-         .service-card::before {
+        }
+        .service-card::before {
             content: "";
             position: absolute;
             inset: -1px;
@@ -999,18 +968,16 @@
             border-radius: var(--radius-lg);
             background: var(--gradient);
             opacity: 0;
-            -webkit-mask:
-               linear-gradient(#000 0 0) content-box,
-               linear-gradient(#000 0 0);
+            -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
             -webkit-mask-composite: xor;
             mask-composite: exclude;
             transition: opacity 0.3s ease;
             pointer-events: none;
-         }
-         .service-card:hover::before {
+        }
+        .service-card:hover::before {
             opacity: 1;
-         }
-         .service-card .icon {
+        }
+        .service-card .icon {
             width: 48px;
             height: 48px;
             border-radius: 14px;
@@ -1021,91 +988,88 @@
             font-size: 22px;
             margin-bottom: 18px;
             border: 1px solid var(--card-border);
-         }
-         .service-card h3 {
+        }
+        .service-card h3 {
             font-size: 20px;
             font-weight: 700;
             margin-bottom: 8px;
-         }
-         .service-card .desc {
+        }
+        .service-card .desc {
             color: var(--muted);
             font-size: 15px;
             line-height: 1.6;
-         }
-         .service-card .tags {
+        }
+        .service-card .tags {
             display: flex;
             flex-wrap: wrap;
             gap: 6px;
             margin-top: 16px;
-         }
-         .service-card .tags span {
+        }
+        .service-card .tags span {
             font-size: 12px;
             color: var(--muted-dim);
             border: 1px solid var(--card-border);
             padding: 4px 12px;
             border-radius: 100px;
-         }
-
-         @media (max-width: 900px) {
+        }
+        @media (max-width: 900px) {
             .services-grid {
-               grid-template-columns: 1fr 1fr;
+                grid-template-columns: 1fr 1fr;
             }
-         }
-         @media (max-width: 560px) {
+        }
+        @media (max-width: 560px) {
             .services-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
-         }
+        }
 
-         /* ===== WHY TRAIVY ===== */
-         .why-grid {
+        /* ===== WHY TRAIVY ===== */
+        .why-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 24px;
-         }
-         .why-card {
+        }
+        .why-card {
             background: var(--card);
             border: 1px solid var(--card-border);
             border-radius: var(--radius-md);
             padding: 28px 30px;
-            transition:
-               border-color 0.3s ease,
-               transform 0.3s ease;
-         }
-         .why-card:hover {
+            transition: border-color 0.3s ease, transform 0.3s ease;
+        }
+        .why-card:hover {
             border-color: var(--hover-border);
             transform: translateY(-3px);
-         }
-         .why-card .num {
+        }
+        .why-card .num {
             font-family: "JetBrains Mono", monospace;
             font-size: 14px;
             color: var(--teal);
             letter-spacing: 0.06em;
-         }
-         .why-card h3 {
+        }
+        .why-card h3 {
             font-size: 19px;
             font-weight: 700;
             margin: 8px 0 6px;
-         }
-         .why-card p {
+        }
+        .why-card p {
             color: var(--muted);
             font-size: 15px;
             line-height: 1.6;
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .why-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
-         }
+        }
 
-         /* ===== PROCESS ===== */
-         .process-steps {
+        /* ===== PROCESS ===== */
+        .process-steps {
             display: flex;
             gap: 16px;
             flex-wrap: wrap;
             justify-content: center;
-         }
-         .process-step {
+        }
+        .process-step {
             flex: 1 1 160px;
             min-width: 140px;
             background: var(--card);
@@ -1113,64 +1077,60 @@
             border-radius: var(--radius-md);
             padding: 24px 20px;
             text-align: center;
-            transition:
-               border-color 0.3s ease,
-               transform 0.3s ease;
+            transition: border-color 0.3s ease, transform 0.3s ease;
             position: relative;
-         }
-         .process-step:hover {
+        }
+        .process-step:hover {
             border-color: var(--hover-border);
             transform: translateY(-4px);
-         }
-         .process-step .step-num {
+        }
+        .process-step .step-num {
             font-family: "JetBrains Mono", monospace;
             font-size: 13px;
             color: var(--teal);
             letter-spacing: 0.06em;
-         }
-         .process-step h4 {
+        }
+        .process-step h4 {
             font-size: 16px;
             font-weight: 700;
             margin: 6px 0 4px;
-         }
-         .process-step p {
+        }
+        .process-step p {
             font-size: 13.5px;
             color: var(--muted);
             line-height: 1.5;
-         }
-         .process-step .arrow {
+        }
+        .process-step .arrow {
             font-size: 20px;
             color: var(--muted-dim);
             margin-top: 8px;
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .process-step {
-               flex: 1 1 130px;
-               min-width: 120px;
-               padding: 18px 14px;
+                flex: 1 1 130px;
+                min-width: 120px;
+                padding: 18px 14px;
             }
-         }
+        }
 
-         /* ===== CASE STUDY ===== */
-         .case-grid {
+        /* ===== CASE STUDY ===== */
+        .case-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 24px;
-         }
-         .case-card {
+        }
+        .case-card {
             background: var(--card);
             border: 1px solid var(--card-border);
             border-radius: var(--radius-lg);
             overflow: hidden;
-            transition:
-               transform 0.4s ease,
-               border-color 0.4s ease;
-         }
-         .case-card:hover {
+            transition: transform 0.4s ease, border-color 0.4s ease;
+        }
+        .case-card:hover {
             transform: translateY(-4px);
             border-color: var(--hover-border);
-         }
-         .case-card .case-thumb {
+        }
+        .case-card .case-thumb {
             height: 200px;
             background: var(--gradient-soft);
             display: flex;
@@ -1180,110 +1140,110 @@
             color: var(--muted-dim);
             position: relative;
             overflow: hidden;
-         }
-         .case-card .case-body {
+        }
+        .case-card .case-body {
             padding: 24px 28px 28px;
-         }
-         .case-card .case-body .tag {
+        }
+        .case-card .case-body .tag {
             font-family: "JetBrains Mono", monospace;
             font-size: 11px;
             letter-spacing: 0.08em;
             text-transform: uppercase;
             color: var(--teal);
-         }
-         .case-card .case-body h3 {
+        }
+        .case-card .case-body h3 {
             font-size: 20px;
             font-weight: 700;
             margin: 6px 0 10px;
-         }
-         .case-card .case-body p {
+        }
+        .case-card .case-body p {
             color: var(--muted);
             font-size: 15px;
             line-height: 1.7;
-         }
-         .case-card .case-body .case-meta {
+        }
+        .case-card .case-body .case-meta {
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
             margin-top: 14px;
             padding-top: 14px;
             border-top: 1px solid var(--card-border);
-         }
-         .case-card .case-body .case-meta span {
+        }
+        .case-card .case-body .case-meta span {
             font-size: 13px;
             color: var(--muted-dim);
-         }
-         .case-card .case-body .case-meta span strong {
+        }
+        .case-card .case-body .case-meta span strong {
             color: var(--ink);
             font-weight: 600;
-         }
-         @media (max-width: 800px) {
+        }
+        @media (max-width: 800px) {
             .case-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
-         }
+        }
 
-         /* ===== TESTIMONIAL ===== */
-         .testi-grid {
+        /* ===== TESTIMONIAL ===== */
+        .testi-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 24px;
-         }
-         .testi-card {
+        }
+        .testi-card {
             background: var(--card);
             border: 1px solid var(--card-border);
             border-radius: var(--radius-md);
             padding: 28px 30px;
             transition: border-color 0.3s ease;
-         }
-         .testi-card:hover {
+        }
+        .testi-card:hover {
             border-color: var(--hover-border);
-         }
-         .testi-card .quote {
+        }
+        .testi-card .quote {
             font-size: 16px;
             line-height: 1.7;
             color: var(--ink);
             font-style: italic;
-         }
-         .testi-card .quote::before {
+        }
+        .testi-card .quote::before {
             content: '"';
             font-size: 28px;
             color: var(--violet);
             font-style: normal;
-         }
-         .testi-card .quote::after {
+        }
+        .testi-card .quote::after {
             content: '"';
             font-size: 28px;
             color: var(--violet);
             font-style: normal;
-         }
-         .testi-card .author {
+        }
+        .testi-card .author {
             margin-top: 16px;
             display: flex;
             align-items: center;
             gap: 12px;
-         }
-         .testi-card .author .name {
+        }
+        .testi-card .author .name {
             font-weight: 600;
             font-size: 15px;
-         }
-         .testi-card .author .role {
+        }
+        .testi-card .author .role {
             font-size: 13px;
             color: var(--muted-dim);
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .testi-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
-         }
+        }
 
-         /* ===== INSTAGRAM ===== */
-         .ig-grid {
+        /* ===== INSTAGRAM ===== */
+        .ig-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 16px;
-         }
-         .ig-item {
+        }
+        .ig-item {
             aspect-ratio: 1;
             border-radius: var(--radius-sm);
             background: var(--gradient-soft);
@@ -1293,35 +1253,33 @@
             justify-content: center;
             font-size: 28px;
             color: var(--muted-dim);
-            transition:
-               border-color 0.3s ease,
-               transform 0.3s ease;
+            transition: border-color 0.3s ease, transform 0.3s ease;
             cursor: pointer;
             overflow: hidden;
-         }
-         .ig-item:hover {
+        }
+        .ig-item:hover {
             border-color: var(--hover-border);
             transform: scale(1.02);
-         }
-         .ig-item .placeholder-text {
+        }
+        .ig-item .placeholder-text {
             font-size: 12px;
             color: var(--muted-dim);
             font-family: "JetBrains Mono", monospace;
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .ig-grid {
-               grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2, 1fr);
             }
-         }
-         @media (max-width: 480px) {
+        }
+        @media (max-width: 480px) {
             .ig-grid {
-               grid-template-columns: repeat(2, 1fr);
-               gap: 10px;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
             }
-         }
+        }
 
-         /* ===== CTA BANNER ===== */
-         .cta-banner {
+        /* ===== CTA BANNER ===== */
+        .cta-banner {
             border-radius: var(--radius-lg);
             background: var(--gradient);
             padding: 56px 48px;
@@ -1333,8 +1291,8 @@
             color: #0a0a1f;
             position: relative;
             overflow: hidden;
-         }
-         .cta-banner::after {
+        }
+        .cta-banner::after {
             content: "";
             position: absolute;
             top: -60%;
@@ -1344,86 +1302,86 @@
             border-radius: 50%;
             background: rgba(255, 255, 255, 0.08);
             pointer-events: none;
-         }
-         .cta-banner h2 {
+        }
+        .cta-banner h2 {
             font-size: clamp(26px, 3.4vw, 38px);
             max-width: 500px;
             color: #0a0a1f;
             position: relative;
             z-index: 1;
-         }
-         .cta-banner p {
+        }
+        .cta-banner p {
             margin-top: 8px;
             color: rgba(10, 10, 31, 0.75);
             font-size: 15.5px;
             position: relative;
             z-index: 1;
-         }
-         .cta-banner .btns {
+        }
+        .cta-banner .btns {
             display: flex;
             gap: 14px;
             flex-wrap: wrap;
             position: relative;
             z-index: 1;
-         }
-         .cta-banner .btn-primary {
+        }
+        .cta-banner .btn-primary {
             background: #0a0a1f;
             color: #f4f2fb;
             box-shadow: 0 8px 30px -10px rgba(0, 0, 0, 0.3);
-         }
-         .cta-banner .btn-primary:hover {
+        }
+        .cta-banner .btn-primary:hover {
             box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.5);
-         }
-         .cta-banner .btn-ghost {
+        }
+        .cta-banner .btn-ghost {
             border-color: rgba(10, 10, 31, 0.3);
             color: #0a0a1f;
-         }
-         .cta-banner .btn-ghost:hover {
+        }
+        .cta-banner .btn-ghost:hover {
             border-color: rgba(10, 10, 31, 0.6);
             background: rgba(10, 10, 31, 0.06);
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .cta-banner {
-               padding: 36px 24px;
-               flex-direction: column;
-               text-align: center;
+                padding: 36px 24px;
+                flex-direction: column;
+                text-align: center;
             }
             .cta-banner h2 {
-               max-width: 100%;
+                max-width: 100%;
             }
             .cta-banner .btns {
-               justify-content: center;
+                justify-content: center;
             }
-         }
+        }
 
-         /* ===== PROJECT BRIEF FORM ===== */
-         .form-wrap {
+        /* ===== PROJECT BRIEF FORM ===== */
+        .form-wrap {
             background: var(--card);
             border: 1px solid var(--card-border);
             border-radius: var(--radius-lg);
             padding: 40px 44px;
-         }
-         .form-grid {
+        }
+        .form-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px;
-         }
-         .form-group {
+        }
+        .form-group {
             display: flex;
             flex-direction: column;
             gap: 6px;
-         }
-         .form-group.full {
+        }
+        .form-group.full {
             grid-column: 1 / -1;
-         }
-         .form-group label {
+        }
+        .form-group label {
             font-size: 13.5px;
             font-weight: 500;
             color: var(--muted);
-         }
-         .form-group input,
-         .form-group select,
-         .form-group textarea {
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
             padding: 12px 16px;
             border-radius: var(--radius-sm);
             border: 1px solid var(--card-border);
@@ -1431,59 +1389,57 @@
             color: var(--ink);
             font-family: inherit;
             font-size: 14px;
-            transition:
-               border-color 0.25s ease,
-               box-shadow 0.25s ease;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
             width: 100%;
-         }
-         .form-group input:focus,
-         .form-group select:focus,
-         .form-group textarea:focus {
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
             outline: none;
             border-color: var(--violet);
             box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
-         }
-         .form-group textarea {
+        }
+        .form-group textarea {
             min-height: 120px;
             resize: vertical;
-         }
-         .form-group select {
+        }
+        .form-group select {
             appearance: none;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239a97c2' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
             background-repeat: no-repeat;
             background-position: right 16px center;
-         }
-         .form-note {
+        }
+        .form-note {
             font-size: 13px;
             color: var(--muted-dim);
             margin-top: 16px;
             text-align: center;
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .form-wrap {
-               padding: 24px 20px;
+                padding: 24px 20px;
             }
             .form-grid {
-               grid-template-columns: 1fr;
+                grid-template-columns: 1fr;
             }
             .form-group.full {
-               grid-column: 1;
+                grid-column: 1;
             }
-         }
+        }
 
-         /* ===== FAQ ===== */
-         .faq-list {
+        /* ===== FAQ ===== */
+        .faq-list {
             max-width: 800px;
             margin: 0 auto;
-         }
-         .faq-item {
+        }
+        .faq-item {
             border-top: 1px solid var(--card-border);
             padding: 20px 0;
-         }
-         .faq-item:last-child {
+        }
+        .faq-item:last-child {
             border-bottom: 1px solid var(--card-border);
-         }
-         .faq-q {
+        }
+        .faq-q {
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -1494,11 +1450,11 @@
             padding: 4px 0;
             transition: color 0.2s ease;
             user-select: none;
-         }
-         .faq-q:hover {
+        }
+        .faq-q:hover {
             color: var(--teal);
-         }
-         .faq-q .icon {
+        }
+        .faq-q .icon {
             flex-shrink: 0;
             width: 30px;
             height: 30px;
@@ -1508,74 +1464,72 @@
             align-items: center;
             justify-content: center;
             font-size: 18px;
-            transition:
-               transform 0.35s ease,
-               border-color 0.3s ease;
+            transition: transform 0.35s ease, border-color 0.3s ease;
             background: var(--bg);
-         }
-         .faq-item.open .faq-q .icon {
+        }
+        .faq-item.open .faq-q .icon {
             transform: rotate(45deg);
             border-color: var(--violet);
-         }
-         .faq-a {
+        }
+        .faq-a {
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
             color: var(--muted);
             font-size: 15px;
             line-height: 1.7;
-         }
-         .faq-a p {
+        }
+        .faq-a p {
             padding-top: 12px;
-         }
-         .faq-item.open .faq-a {
+        }
+        .faq-item.open .faq-a {
             max-height: 300px;
-         }
+        }
 
-         /* ===== FOOTER ===== */
-         footer {
+        /* ===== FOOTER ===== */
+        footer {
             border-top: 1px solid var(--card-border);
             padding: 56px 0 28px;
             margin-top: 20px;
-         }
-         .footer-top {
+        }
+        .footer-top {
             display: flex;
             justify-content: space-between;
             flex-wrap: wrap;
             gap: 40px;
             padding-bottom: 40px;
-         }
-         .footer-brand {
+        }
+        .footer-brand {
             max-width: 320px;
-         }
-         .footer-brand .logo-wrapper {
+        }
+        .footer-brand .logo-wrapper {
             margin-bottom: 12px;
-         }
-         .footer-brand .logo-img {
+        }
+        .footer-brand .logo-img {
             height: 38px;
-         }
-         .footer-brand .logo-text {
+        }
+        .footer-brand .logo-text {
             font-size: 19px;
-         }
-         .footer-brand p {
+        }
+        .footer-brand p {
             color: var(--muted);
             font-size: 14.5px;
             line-height: 1.7;
             margin-top: 8px;
-         }
-         .footer-brand .tagline {
+        }
+        .footer-brand .tagline {
             font-family: "Bricolage Grotesque", sans-serif;
             font-size: 15px;
             font-weight: 500;
             color: var(--muted-dim);
             margin-top: 6px;
-         }
-         .footer-links {
+        }
+        .footer-links {
             display: flex;
             gap: 48px;
             flex-wrap: wrap;
-         }
-         .footer-links h4 {
+        }
+        .footer-links h4 {
             font-family: "JetBrains Mono", monospace;
             font-size: 12px;
             letter-spacing: 0.08em;
@@ -1583,19 +1537,19 @@
             color: var(--muted-dim);
             margin-bottom: 14px;
             font-weight: 500;
-         }
-         .footer-links li {
+        }
+        .footer-links li {
             margin-bottom: 8px;
-         }
-         .footer-links a {
+        }
+        .footer-links a {
             font-size: 14px;
             color: var(--muted);
             transition: color 0.2s ease;
-         }
-         .footer-links a:hover {
+        }
+        .footer-links a:hover {
             color: var(--ink);
-         }
-         .footer-bottom {
+        }
+        .footer-bottom {
             padding-top: 24px;
             border-top: 1px solid var(--card-border);
             display: flex;
@@ -1604,1192 +1558,633 @@
             gap: 12px;
             font-size: 13px;
             color: var(--muted-dim);
-         }
-         .footer-social {
+        }
+        .footer-social {
             display: flex;
             gap: 16px;
-         }
-         .footer-social a {
+        }
+        .footer-social a {
             color: var(--muted);
             transition: color 0.2s ease;
             font-size: 14px;
-         }
-         .footer-social a:hover {
+        }
+        .footer-social a:hover {
             color: var(--ink);
-         }
-         @media (max-width: 700px) {
+        }
+        @media (max-width: 700px) {
             .footer-top {
-               flex-direction: column;
-               gap: 32px;
+                flex-direction: column;
+                gap: 32px;
             }
             .footer-links {
-               gap: 32px;
+                gap: 32px;
             }
             .footer-bottom {
-               flex-direction: column;
-               text-align: center;
+                flex-direction: column;
+                text-align: center;
             }
-         }
+        }
 
-         /* ===== SCROLLBAR ===== */
-         ::-webkit-scrollbar {
+        /* ===== SCROLLBAR ===== */
+        ::-webkit-scrollbar {
             width: 6px;
-         }
-         ::-webkit-scrollbar-track {
+        }
+        ::-webkit-scrollbar-track {
             background: var(--bg);
-         }
-         ::-webkit-scrollbar-thumb {
+        }
+        ::-webkit-scrollbar-thumb {
             background: var(--violet);
             border-radius: 3px;
-         }
-         ::-webkit-scrollbar-thumb:hover {
+        }
+        ::-webkit-scrollbar-thumb:hover {
             background: var(--pink);
-         }
-         ::selection {
+        }
+        ::selection {
             background: var(--violet);
             color: #fff;
-         }
+        }
 
-         /* ===== RESPONSIVE ADJUSTMENTS ===== */
-         @media (max-width: 480px) {
+        @media (max-width: 480px) {
             section {
-               padding: 50px 0;
+                padding: 50px 0;
             }
             .section-head {
-               margin-bottom: 32px;
+                margin-bottom: 32px;
             }
             .section-head h2 {
-               font-size: 26px;
+                font-size: 26px;
             }
             .section-head p {
-               font-size: 15px;
+                font-size: 15px;
             }
             .btn {
-               padding: 12px 20px;
-               font-size: 13px;
+                padding: 12px 20px;
+                font-size: 13px;
             }
             .hero-actions .btn {
-               width: 100%;
-               justify-content: center;
+                width: 100%;
+                justify-content: center;
             }
-         }
-      </style>
-   </head>
+        }
+    </style>
+</head>
+<body>
 
-   <body>
-      <!-- ===== SVG GRADIENT FOR ICONS ===== -->
-      <svg width="0" height="0" style="position: absolute">
-         <defs>
+    <!-- ===== SVG GRADIENT ===== -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
             <linearGradient id="theme-gradient" x1="0" y1="0" x2="1" y2="1">
-               <stop offset="0%" stop-color="#e85bcb" />
-               <stop offset="45%" stop-color="#8b5cf6" />
-               <stop offset="70%" stop-color="#4f8cff" />
-               <stop offset="100%" stop-color="#20b8b0" />
+                <stop offset="0%" stop-color="#e85bcb" />
+                <stop offset="45%" stop-color="#8b5cf6" />
+                <stop offset="70%" stop-color="#4f8cff" />
+                <stop offset="100%" stop-color="#20b8b0" />
             </linearGradient>
-         </defs>
-      </svg>
+        </defs>
+    </svg>
 
-      <!-- ===== HEADER / NAVBAR ===== -->
-      <header>
-         <nav>
+    <!-- ===== HEADER ===== -->
+    <header>
+        <nav>
             <a href="#top" class="logo-wrapper">
-               <img
-                  src="logo-traivy.png"
-                  alt="Traivy Creation Logo"
-                  class="logo-img"
-               />
-               <span class="logo-text">Traivy<span> Creation</span></span>
+                <img src="logo-traivy.png" alt="Traivy Creation" class="logo-img" />
+                <span class="logo-text">Traivy<span> Creation</span></span>
             </a>
 
-            <ul class="nav-links">
-               <li><a href="#layanan">Layanan</a></li>
-               <li><a href="#tentang">Tentang</a></li>
-               <li><a href="#portfolio">Portfolio</a></li>
-               <li><a href="#proses">Proses</a></li>
-               <li><a href="#faq">FAQ</a></li>
+            <ul class="nav-links" id="navLinks">
+                <li>
+                    <a href="#">Tentang Kami</a>
+                    <ul class="dropdown">
+                        <li><a href="#tentang">Mengapa Traivy</a></li>
+                        <li><a href="#testimoni">Testimoni</a></li>
+                        <li><a href="#proses">Proses Kerja</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Layanan</a>
+                    <ul class="dropdown">
+                        <li><a href="#layanan">Semua Layanan</a></li>
+                        <li><a href="#layanan">Branding</a></li>
+                        <li><a href="#layanan">Graphic Design</a></li>
+                        <li><a href="#layanan">Social Media</a></li>
+                        <li><a href="#layanan">Video & Content</a></li>
+                        <li><a href="#layanan">Website</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Portfolio</a>
+                    <ul class="dropdown">
+                        <li><a href="#portfolio">Selected Works</a></li>
+                        <li><a href="#case-study">Case Studies</a></li>
+                    </ul>
+                </li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#kontak">Kontak</a></li>
             </ul>
 
             <div class="nav-cta">
-               <a
-                  class="btn btn-ghost"
-                  href="https://instagram.com/traivycreation"
-                  target="_blank"
-                  rel="noopener"
-                  >DM Instagram</a
-               >
-               <a class="btn btn-primary" href="#kontak">Konsultasi Gratis</a>
-               <button
-                  class="theme-toggle"
-                  id="themeToggle"
-                  type="button"
-                  aria-label="Ganti tema"
-               >
-                  <svg
-                     class="icon-moon"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke-width="2"
-                     stroke-linecap="round"
-                     stroke-linejoin="round"
-                  >
-                     <path
-                        d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
-                     />
-                  </svg>
-                  <svg
-                     class="icon-sun"
-                     viewBox="0 0 24 24"
-                     fill="none"
-                     stroke-width="2"
-                     stroke-linecap="round"
-                     stroke-linejoin="round"
-                  >
-                     <circle cx="12" cy="12" r="4.5" />
-                     <path
-                        d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"
-                     />
-                  </svg>
-               </button>
-               <button class="menu-toggle" aria-label="Buka menu">☰</button>
+                <a class="btn btn-ghost" href="https://instagram.com/traivycreation" target="_blank" rel="noopener">DM Instagram</a>
+                <a class="btn btn-primary" href="#kontak">Konsultasi Gratis</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4.5" />
+                        <path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" />
+                    </svg>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
             </div>
-         </nav>
-      </header>
+        </nav>
+    </header>
 
-      <!-- ===== MAIN ===== -->
-      <main id="top">
-         <!-- ===== HERO ===== -->
-         <section class="hero">
+    <!-- ===== MAIN ===== -->
+    <main id="top">
+
+        <!-- ===== HERO ===== -->
+        <section class="hero">
             <div class="blob b1"></div>
             <div class="blob b2"></div>
             <div class="blob b3"></div>
 
             <div class="wrap">
-               <div class="hero-grid">
-                  <div class="hero-content reveal">
-                     <div class="eyebrow">Creative Digital Agency</div>
-                     <h1>
-                        Bangun identitas visual yang
-                        <span class="hero-underline gradient-text">
-                           berani terlihat
-                           <svg viewBox="0 0 220 14" preserveAspectRatio="none">
-                              <path
-                                 d="M2 9 C 60 2, 160 2, 218 9"
-                                 stroke="url(#theme-gradient)"
-                                 stroke-width="3"
-                                 fill="none"
-                                 stroke-linecap="round"
-                              />
-                           </svg>
-                        </span>
-                     </h1>
-                     <p class="lead">
-                        Traivy Creation membantu UMKM, brand, dan personal brand
-                        membangun identitas visual melalui desain, konten, dan
-                        solusi digital yang konsisten dan profesional.
-                     </p>
-                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#kontak"
-                           >Konsultasi Gratis →</a
-                        >
-                        <a class="btn btn-ghost" href="#portfolio"
-                           >Lihat Portfolio</a
-                        >
-                     </div>
-                  </div>
+                <!-- iframe Canva di atas headline -->
+                <div class="hero-iframe-wrap reveal">
+                    <div style="position:relative; padding-bottom:28%; height:0; overflow:hidden; background:var(--bg);">
+                        <iframe loading="lazy" style="position:absolute; top:0; left:0; width:100%; height:100%; border:none;" src="https://www.canva.com/design/DAHPKIO1UQA/HzQ9jA8CqapQCdOzAEb1nQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
+                    </div>
+                    <div class="canva-link">
+                        <span>Lihat portofolio lengkap di </span>
+                        <a href="https://www.canva.com/design/DAHPKIO1UQA/HzQ9jA8CqapQCdOzAEb1nQ/view" target="_blank" rel="noopener">Canva →</a>
+                    </div>
+                </div>
 
-                  <div class="hero-visual reveal reveal-delay-1">
-                     <div class="hero-visual-inner">
-                        <img
-                           src="logo-traivy.png"
-                           alt="Traivy Creation"
-                           class="hero-mockup"
-                        />
-                        <!-- floating cards -->
-                        <div class="float-card f1">
-                           <span class="icon">🎨</span> Brand Identity
+                <div class="hero-grid">
+                    <div class="hero-content reveal">
+                        <div class="eyebrow">Creative Digital Agency</div>
+                        <h1>
+                            Bangun identitas visual yang
+                            <span class="hero-underline gradient-text">
+                                berani terlihat
+                                <svg viewBox="0 0 220 14" preserveAspectRatio="none">
+                                    <path d="M2 9 C 60 2, 160 2, 218 9" stroke="url(#theme-gradient)" stroke-width="3" fill="none" stroke-linecap="round" />
+                                </svg>
+                            </span>
+                        </h1>
+                        <p class="lead">
+                            Traivy Creation membantu UMKM, brand, dan personal brand
+                            membangun identitas visual melalui desain, konten, dan
+                            solusi digital yang konsisten dan profesional.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="#kontak">Konsultasi Gratis →</a>
+                            <a class="btn btn-ghost" href="#portfolio">Lihat Portfolio</a>
                         </div>
-                        <div class="float-card f2">
-                           <span class="icon">📱</span> Social Media
+                    </div>
+
+                    <div class="hero-visual reveal reveal-delay-1">
+                        <div class="hero-visual-inner">
+                            <img src="logo-traivy.png" alt="Traivy Creation" class="hero-mockup" />
+                            <div class="float-card f1"><span class="icon">🎨</span> Brand Identity</div>
+                            <div class="float-card f2"><span class="icon">📱</span> Social Media</div>
+                            <div class="float-card f3"><span class="icon">🎬</span> Video Content</div>
                         </div>
-                        <div class="float-card f3">
-                           <span class="icon">🎬</span> Video Content
-                        </div>
-                     </div>
-                  </div>
-               </div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== TRUST BAR ===== -->
-         <div class="trust-bar">
+        <!-- ===== TRUST BAR ===== -->
+        <div class="trust-bar">
             <div class="wrap">
-               <div class="trust-bar-inner reveal">
-                  <div class="trust-item">
-                     <span class="num gradient-text">50+</span>
-                     <span class="label">Project Selesai</span>
-                  </div>
-                  <div class="trust-divider"></div>
-                  <div class="trust-item">
-                     <span class="num gradient-text">30+</span>
-                     <span class="label">Brand &amp; Klien</span>
-                  </div>
-                  <div class="trust-divider"></div>
-                  <div class="trust-item">
-                     <span class="num gradient-text">6</span>
-                     <span class="label">Layanan Kreatif</span>
-                  </div>
-                  <div class="trust-divider"></div>
-                  <div class="trust-item">
-                     <span class="num gradient-text">100%</span>
-                     <span class="label">Kepuasan Klien</span>
-                  </div>
-               </div>
+                <div class="trust-bar-inner reveal">
+                    <div class="trust-item">
+                        <span class="num gradient-text">50+</span>
+                        <span class="label">Project Selesai</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="num gradient-text">30+</span>
+                        <span class="label">Brand &amp; Klien</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="num gradient-text">6</span>
+                        <span class="label">Layanan Kreatif</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="num gradient-text">100%</span>
+                        <span class="label">Kepuasan Klien</span>
+                    </div>
+                </div>
             </div>
-         </div>
+        </div>
 
-         <!-- ===== FEATURED PORTFOLIO ===== -->
-         <section id="portfolio">
+        <!-- ===== FEATURED PORTFOLIO ===== -->
+        <section id="portfolio">
             <div class="wrap">
-               <div class="section-head reveal">
-                  <div class="eyebrow">Selected Works</div>
-                  <h2>
-                     Beberapa karya yang kami buat untuk membantu brand tampil
-                     lebih kuat dan konsisten.
-                  </h2>
-               </div>
-
-               <div class="portfolio-grid">
-                  <div class="portfolio-card reveal reveal-delay-1">
-                     <div class="thumb">
-                        <span>✦</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Branding · Visual Identity</div>
-                        <h3>Brand Identity</h3>
-                        <p>
-                           Logo, palet warna, dan sistem visual untuk brand F&B.
-                        </p>
-                     </div>
-                  </div>
-
-                  <div class="portfolio-card reveal reveal-delay-2">
-                     <div class="thumb">
-                        <span>◈</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Social Media · Design</div>
-                        <h3>Social Media Campaign</h3>
-                        <p>
-                           Feed, stories, dan konten visual untuk campaign
-                           produk.
-                        </p>
-                     </div>
-                  </div>
-
-                  <div class="portfolio-card reveal reveal-delay-3">
-                     <div class="thumb">
-                        <span>◇</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Website · UI Design</div>
-                        <h3>Digital Presence</h3>
-                        <p>Landing page dan antarmuka digital yang modern.</p>
-                     </div>
-                  </div>
-
-                  <div class="portfolio-card reveal reveal-delay-1">
-                     <div class="thumb">
-                        <span>▣</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Design · Content</div>
-                        <h3>Creative Content</h3>
-                        <p>
-                           Konten visual untuk media sosial dan promosi digital.
-                        </p>
-                     </div>
-                  </div>
-
-                  <div class="portfolio-card reveal reveal-delay-2">
-                     <div class="thumb">
-                        <span>✧</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Video · Motion</div>
-                        <h3>Video Promosi</h3>
-                        <p>Editing video dan motion graphic untuk brand.</p>
-                     </div>
-                  </div>
-
-                  <div class="portfolio-card reveal reveal-delay-3">
-                     <div class="thumb">
-                        <span>✦</span>
-                        <div class="overlay"><span>Lihat Project</span></div>
-                     </div>
-                     <div class="info">
-                        <div class="cat">Branding · Packaging</div>
-                        <h3>Packaging Design</h3>
-                        <p>
-                           Desain kemasan produk yang menarik dan fungsional.
-                        </p>
-                     </div>
-                  </div>
-               </div>
+                <div class="section-head reveal">
+                    <div class="eyebrow">Selected Works</div>
+                    <h2>Beberapa karya yang kami buat untuk membantu brand tampil lebih kuat dan konsisten.</h2>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card reveal reveal-delay-1">
+                        <div class="thumb"><span>✦</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Branding · Visual Identity</div><h3>Brand Identity</h3><p>Logo, palet warna, dan sistem visual untuk brand F&B.</p></div>
+                    </div>
+                    <div class="portfolio-card reveal reveal-delay-2">
+                        <div class="thumb"><span>◈</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Social Media · Design</div><h3>Social Media Campaign</h3><p>Feed, stories, dan konten visual untuk campaign produk.</p></div>
+                    </div>
+                    <div class="portfolio-card reveal reveal-delay-3">
+                        <div class="thumb"><span>◇</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Website · UI Design</div><h3>Digital Presence</h3><p>Landing page dan antarmuka digital yang modern.</p></div>
+                    </div>
+                    <div class="portfolio-card reveal reveal-delay-1">
+                        <div class="thumb"><span>▣</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Design · Content</div><h3>Creative Content</h3><p>Konten visual untuk media sosial dan promosi digital.</p></div>
+                    </div>
+                    <div class="portfolio-card reveal reveal-delay-2">
+                        <div class="thumb"><span>✧</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Video · Motion</div><h3>Video Promosi</h3><p>Editing video dan motion graphic untuk brand.</p></div>
+                    </div>
+                    <div class="portfolio-card reveal reveal-delay-3">
+                        <div class="thumb"><span>✦</span><div class="overlay"><span>Lihat Project</span></div></div>
+                        <div class="info"><div class="cat">Branding · Packaging</div><h3>Packaging Design</h3><p>Desain kemasan produk yang menarik dan fungsional.</p></div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <div class="wrap"><div class="divider"></div></div>
+        <div class="wrap"><div class="divider"></div></div>
 
-         <!-- ===== SERVICES ===== -->
-         <section id="layanan">
-            <div class="wrap"><div class="divider"></div></div>
-            <!-- ===== CANVA PORTFOLIO ===== -->
-            <section id="canva-design">
-               <div class="wrap">
-                  <div class="section-head center reveal">
-                     <div class="eyebrow">Canva Design</div>
-                     <h2>Lihat Portofolio Desain Kami</h2>
-                     <p>
-                        Beberapa karya visual yang kami buat menggunakan Canva.
-                     </p>
-                  </div>
-
-                  <div
-                     class="reveal"
-                     style="
-                        position: relative;
-                        padding-bottom: 56.25%;
-                        height: 0;
-                        overflow: hidden;
-                        border-radius: var(--radius-lg);
-                        border: 1px solid var(--card-border);
-                        background: var(--card);
-                     "
-                  >
-                     <div
-                        style="
-                           position: relative;
-                           width: 100%;
-                           height: 0;
-                           padding-top: 56.25%;
-                           padding-bottom: 0;
-                           box-shadow: 0 2px 8px 0 rgba(63, 69, 81, 0.16);
-                           margin-top: 1.6em;
-                           margin-bottom: 0.9em;
-                           overflow: hidden;
-                           border-radius: 8px;
-                           will-change: transform;
-                        "
-                     >
-                        <iframe
-                           loading="lazy"
-                           style="
-                              position: absolute;
-                              width: 100%;
-                              height: 100%;
-                              top: 0;
-                              left: 0;
-                              border: none;
-                              padding: 0;
-                              margin: 0;
-                           "
-                           src="https://www.canva.com/design/DAHPKIO1UQA/HzQ9jA8CqapQCdOzAEb1nQ/view?embed"
-                           allowfullscreen="allowfullscreen"
-                           allow="fullscreen"
-                        >
-                        </iframe>
-                     </div>
-                     <a
-                        href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHPKIO1UQA&#x2F;HzQ9jA8CqapQCdOzAEb1nQ&#x2F;view?utm_content=DAHPKIO1UQA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link"
-                        target="_blank"
-                        rel="noopener"
-                        >Port TRAIVY CRATION</a
-                     >
-                     oleh Muhamad khoirul Faiq
-                  </div>
-
-                  <div style="text-align: center; margin-top: 20px">
-                     <a
-                        class="btn btn-ghost"
-                        href="https://www.canva.com/design/DAHPKIO1UQA/HzQ9jA8CqapQCdOzAEb1nQ/view"
-                        target="_blank"
-                        rel="noopener"
-                        >Buka di Canva →</a
-                     >
-                  </div>
-               </div>
-            </section>
+        <!-- ===== SERVICES ===== -->
+        <section id="layanan">
             <div class="wrap">
-               <div class="section-head reveal">
-                  <div class="eyebrow">What We Create</div>
-                  <h2>
-                     Dari identitas visual hingga konten digital, kami membantu
-                     brand tampil konsisten di setiap titik interaksi.
-                  </h2>
-               </div>
-
-               <div class="services-grid">
-                  <div class="service-card reveal reveal-delay-1">
-                     <div class="icon">🎯</div>
-                     <h3>Branding &amp; Visual Identity</h3>
-                     <p class="desc">
-                        Membangun identitas visual yang kuat dan mudah dikenali,
-                        mulai dari logo, palet warna, hingga sistem visual yang
-                        terintegrasi.
-                     </p>
-                     <div class="tags">
-                        <span>Logo</span><span>Palet Warna</span
-                        ><span>Guidelines</span>
-                     </div>
-                  </div>
-
-                  <div class="service-card reveal reveal-delay-2">
-                     <div class="icon">🖌️</div>
-                     <h3>Graphic Design</h3>
-                     <p class="desc">
-                        Desain visual untuk kebutuhan promosi dan komunikasi
-                        brand, dari feed Instagram hingga materi cetak.
-                     </p>
-                     <div class="tags">
-                        <span>Feed</span><span>Banner</span><span>Poster</span
-                        ><span>Kemasan</span>
-                     </div>
-                  </div>
-
-                  <div class="service-card reveal reveal-delay-3">
-                     <div class="icon">📱</div>
-                     <h3>Social Media</h3>
-                     <p class="desc">
-                        Membantu brand tampil konsisten dan menarik di media
-                        sosial dengan konten visual dan strategi yang tepat.
-                     </p>
-                     <div class="tags">
-                        <span>Konten</span><span>Penjadwalan</span
-                        ><span>Analisis</span>
-                     </div>
-                  </div>
-
-                  <div class="service-card reveal reveal-delay-1">
-                     <div class="icon">🎬</div>
-                     <h3>Video &amp; Content</h3>
-                     <p class="desc">
-                        Konten visual yang membantu brand berkomunikasi lebih
-                        efektif melalui video, motion graphic, dan konten
-                        digital lainnya.
-                     </p>
-                     <div class="tags">
-                        <span>Reels</span><span>Short Video</span
-                        ><span>Motion</span>
-                     </div>
-                  </div>
-
-                  <div class="service-card reveal reveal-delay-2">
-                     <div class="icon">🌐</div>
-                     <h3>Website &amp; Digital Presence</h3>
-                     <p class="desc">
-                        Membangun kehadiran digital yang profesional dengan
-                        desain website yang modern dan user-friendly.
-                     </p>
-                     <div class="tags">
-                        <span>Landing Page</span><span>UI/UX</span
-                        ><span>Responsive</span>
-                     </div>
-                  </div>
-
-                  <div class="service-card reveal reveal-delay-3">
-                     <div class="icon">✨</div>
-                     <h3>Creative Services</h3>
-                     <p class="desc">
-                        Solusi kreatif sesuai kebutuhan project — dari desain
-                        khusus hingga konsultasi strategi visual.
-                     </p>
-                     <div class="tags">
-                        <span>Custom</span><span>Konsultasi</span
-                        ><span>Kreatif</span>
-                     </div>
-                  </div>
-               </div>
+                <div class="section-head reveal">
+                    <div class="eyebrow">What We Create</div>
+                    <h2>Dari identitas visual hingga konten digital, kami membantu brand tampil konsisten di setiap titik interaksi.</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="icon">🎯</div>
+                        <h3>Branding &amp; Visual Identity</h3>
+                        <p class="desc">Membangun identitas visual yang kuat dan mudah dikenali, mulai dari logo, palet warna, hingga sistem visual yang terintegrasi.</p>
+                        <div class="tags"><span>Logo</span><span>Palet Warna</span><span>Guidelines</span></div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="icon">🖌️</div>
+                        <h3>Graphic Design</h3>
+                        <p class="desc">Desain visual untuk kebutuhan promosi dan komunikasi brand, dari feed Instagram hingga materi cetak.</p>
+                        <div class="tags"><span>Feed</span><span>Banner</span><span>Poster</span><span>Kemasan</span></div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="icon">📱</div>
+                        <h3>Social Media</h3>
+                        <p class="desc">Membantu brand tampil konsisten dan menarik di media sosial dengan konten visual dan strategi yang tepat.</p>
+                        <div class="tags"><span>Konten</span><span>Penjadwalan</span><span>Analisis</span></div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="icon">🎬</div>
+                        <h3>Video &amp; Content</h3>
+                        <p class="desc">Konten visual yang membantu brand berkomunikasi lebih efektif melalui video, motion graphic, dan konten digital lainnya.</p>
+                        <div class="tags"><span>Reels</span><span>Short Video</span><span>Motion</span></div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="icon">🌐</div>
+                        <h3>Website &amp; Digital Presence</h3>
+                        <p class="desc">Membangun kehadiran digital yang profesional dengan desain website yang modern dan user-friendly.</p>
+                        <div class="tags"><span>Landing Page</span><span>UI/UX</span><span>Responsive</span></div>
+                    </div>
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="icon">✨</div>
+                        <h3>Creative Services</h3>
+                        <p class="desc">Solusi kreatif sesuai kebutuhan project — dari desain khusus hingga konsultasi strategi visual.</p>
+                        <div class="tags"><span>Custom</span><span>Konsultasi</span><span>Kreatif</span></div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== WHY TRAIVY ===== -->
-         <section id="tentang">
+        <!-- ===== WHY TRAIVY ===== -->
+        <section id="tentang">
             <div class="wrap">
-               <div class="section-head reveal">
-                  <div class="eyebrow">Why Traivy</div>
-                  <h2>
-                     Bukan sekadar desain. Kami membangun identitas yang
-                     bertahan.
-                  </h2>
-               </div>
-
-               <div class="why-grid">
-                  <div class="why-card reveal reveal-delay-1">
-                     <div class="num">01</div>
-                     <h3>Strategy First</h3>
-                     <p>
-                        Kami memahami kebutuhan dan tujuan brand sebelum
-                        menentukan arah visual. Setiap desain lahir dari
-                        strategi yang matang.
-                     </p>
-                  </div>
-                  <div class="why-card reveal reveal-delay-2">
-                     <div class="num">02</div>
-                     <h3>Designed With Purpose</h3>
-                     <p>
-                        Setiap desain dibuat bukan hanya agar terlihat bagus,
-                        tetapi agar memiliki fungsi dan menyampaikan pesan yang
-                        jelas.
-                     </p>
-                  </div>
-                  <div class="why-card reveal reveal-delay-3">
-                     <div class="num">03</div>
-                     <h3>Consistent Identity</h3>
-                     <p>
-                        Membantu brand memiliki visual yang konsisten di
-                        berbagai media — dari digital hingga cetak.
-                     </p>
-                  </div>
-                  <div class="why-card reveal reveal-delay-4">
-                     <div class="num">04</div>
-                     <h3>Collaborative Process</h3>
-                     <p>
-                        Klien terlibat dalam proses sehingga hasil akhir tetap
-                        sesuai dengan karakter dan kebutuhan brand.
-                     </p>
-                  </div>
-               </div>
+                <div class="section-head reveal">
+                    <div class="eyebrow">Why Traivy</div>
+                    <h2>Bukan sekadar desain. Kami membangun identitas yang bertahan.</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card reveal reveal-delay-1"><div class="num">01</div><h3>Strategy First</h3><p>Kami memahami kebutuhan dan tujuan brand sebelum menentukan arah visual. Setiap desain lahir dari strategi yang matang.</p></div>
+                    <div class="why-card reveal reveal-delay-2"><div class="num">02</div><h3>Designed With Purpose</h3><p>Setiap desain dibuat bukan hanya agar terlihat bagus, tetapi agar memiliki fungsi dan menyampaikan pesan yang jelas.</p></div>
+                    <div class="why-card reveal reveal-delay-3"><div class="num">03</div><h3>Consistent Identity</h3><p>Membantu brand memiliki visual yang konsisten di berbagai media — dari digital hingga cetak.</p></div>
+                    <div class="why-card reveal reveal-delay-4"><div class="num">04</div><h3>Collaborative Process</h3><p>Klien terlibat dalam proses sehingga hasil akhir tetap sesuai dengan karakter dan kebutuhan brand.</p></div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== HOW WE WORK ===== -->
-         <section id="proses" style="padding-top: 40px">
+        <!-- ===== HOW WE WORK ===== -->
+        <section id="proses" style="padding-top:40px;">
             <div class="wrap">
-               <div class="section-head center reveal">
-                  <div class="eyebrow">How We Work</div>
-                  <h2>From Idea to Impact</h2>
-                  <p>
-                     Proses kerja yang transparan dan terstruktur untuk
-                     memastikan hasil akhir sesuai dengan ekspektasi.
-                  </p>
-               </div>
-
-               <div class="process-steps reveal">
-                  <div class="process-step">
-                     <div class="step-num">01</div>
-                     <h4>Discover</h4>
-                     <p>
-                        Memahami brand, kebutuhan, target audience, dan tujuan.
-                     </p>
-                     <div class="arrow">↓</div>
-                  </div>
-                  <div class="process-step">
-                     <div class="step-num">02</div>
-                     <h4>Strategize</h4>
-                     <p>Menentukan konsep dan arah kreatif yang tepat.</p>
-                     <div class="arrow">↓</div>
-                  </div>
-                  <div class="process-step">
-                     <div class="step-num">03</div>
-                     <h4>Create</h4>
-                     <p>Mengembangkan desain dan konten secara profesional.</p>
-                     <div class="arrow">↓</div>
-                  </div>
-                  <div class="process-step">
-                     <div class="step-num">04</div>
-                     <h4>Refine</h4>
-                     <p>Review, feedback, dan revisi hingga sempurna.</p>
-                     <div class="arrow">↓</div>
-                  </div>
-                  <div class="process-step">
-                     <div class="step-num">05</div>
-                     <h4>Deliver</h4>
-                     <p>Finalisasi dan menyerahkan hasil siap digunakan.</p>
-                  </div>
-               </div>
+                <div class="section-head center reveal">
+                    <div class="eyebrow">How We Work</div>
+                    <h2>From Idea to Impact</h2>
+                    <p>Proses kerja yang transparan dan terstruktur untuk memastikan hasil akhir sesuai dengan ekspektasi.</p>
+                </div>
+                <div class="process-steps reveal">
+                    <div class="process-step"><div class="step-num">01</div><h4>Discover</h4><p>Memahami brand, kebutuhan, target audience, dan tujuan.</p><div class="arrow">↓</div></div>
+                    <div class="process-step"><div class="step-num">02</div><h4>Strategize</h4><p>Menentukan konsep dan arah kreatif yang tepat.</p><div class="arrow">↓</div></div>
+                    <div class="process-step"><div class="step-num">03</div><h4>Create</h4><p>Mengembangkan desain dan konten secara profesional.</p><div class="arrow">↓</div></div>
+                    <div class="process-step"><div class="step-num">04</div><h4>Refine</h4><p>Review, feedback, dan revisi hingga sempurna.</p><div class="arrow">↓</div></div>
+                    <div class="process-step"><div class="step-num">05</div><h4>Deliver</h4><p>Finalisasi dan menyerahkan hasil siap digunakan.</p></div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== CASE STUDIES ===== -->
-         <section id="case-study">
+        <!-- ===== CASE STUDIES ===== -->
+        <section id="case-study">
             <div class="wrap">
-               <div class="section-head reveal">
-                  <div class="eyebrow">Behind The Work</div>
-                  <h2>
-                     Beberapa project yang kami kerjakan dengan pendekatan
-                     strategis.
-                  </h2>
-               </div>
-
-               <div class="case-grid">
-                  <div class="case-card reveal reveal-delay-1">
-                     <div class="case-thumb">
-                        <span>◈</span>
-                     </div>
-                     <div class="case-body">
-                        <div class="tag">Case Study</div>
-                        <h3>Brand Identity untuk F&B Startup</h3>
-                        <p>
-                           Kami membantu sebuah brand F&B membangun identitas
-                           visual dari nol — mulai dari logo, palet warna,
-                           hingga sistem visual yang diterapkan di kemasan dan
-                           media sosial.
-                        </p>
-                        <div class="case-meta">
-                           <span
-                              ><strong>Challenge:</strong> Brand baru tanpa
-                              identitas</span
-                           >
-                           <span
-                              ><strong>Result:</strong> Identitas visual yang
-                              kuat dan siap launch</span
-                           >
+                <div class="section-head reveal">
+                    <div class="eyebrow">Behind The Work</div>
+                    <h2>Beberapa project yang kami kerjakan dengan pendekatan strategis.</h2>
+                </div>
+                <div class="case-grid">
+                    <div class="case-card reveal reveal-delay-1">
+                        <div class="case-thumb"><span>◈</span></div>
+                        <div class="case-body">
+                            <div class="tag">Case Study</div>
+                            <h3>Brand Identity untuk F&B Startup</h3>
+                            <p>Kami membantu sebuah brand F&B membangun identitas visual dari nol — mulai dari logo, palet warna, hingga sistem visual yang diterapkan di kemasan dan media sosial.</p>
+                            <div class="case-meta"><span><strong>Challenge:</strong> Brand baru tanpa identitas</span><span><strong>Result:</strong> Identitas visual yang kuat dan siap launch</span></div>
                         </div>
-                     </div>
-                  </div>
-
-                  <div class="case-card reveal reveal-delay-2">
-                     <div class="case-thumb">
-                        <span>✧</span>
-                     </div>
-                     <div class="case-body">
-                        <div class="tag">Case Study</div>
-                        <h3>Social Media Campaign untuk Produk Kecantikan</h3>
-                        <p>
-                           Merancang dan menjalankan campaign media sosial
-                           selama 3 bulan, termasuk feed design, stories, dan
-                           video pendek yang meningkatkan engagement secara
-                           signifikan.
-                        </p>
-                        <div class="case-meta">
-                           <span
-                              ><strong>Challenge:</strong> Engagement
-                              rendah</span
-                           >
-                           <span
-                              ><strong>Result:</strong> Engagement naik
-                              65%</span
-                           >
+                    </div>
+                    <div class="case-card reveal reveal-delay-2">
+                        <div class="case-thumb"><span>✧</span></div>
+                        <div class="case-body">
+                            <div class="tag">Case Study</div>
+                            <h3>Social Media Campaign untuk Produk Kecantikan</h3>
+                            <p>Merancang dan menjalankan campaign media sosial selama 3 bulan, termasuk feed design, stories, dan video pendek yang meningkatkan engagement secara signifikan.</p>
+                            <div class="case-meta"><span><strong>Challenge:</strong> Engagement rendah</span><span><strong>Result:</strong> Engagement naik 65%</span></div>
                         </div>
-                     </div>
-                  </div>
-               </div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== TESTIMONIALS ===== -->
-         <section id="testimoni">
+        <!-- ===== TESTIMONIALS ===== -->
+        <section id="testimoni">
             <div class="wrap">
-               <div class="section-head center reveal">
-                  <div class="eyebrow">Testimonial</div>
-                  <h2>What Our Clients Say</h2>
-               </div>
-
-               <div class="testi-grid">
-                  <div class="testi-card reveal reveal-delay-1">
-                     <div class="quote">
-                        Traivy Creation membantu kami menemukan identitas visual
-                        yang tepat. Prosesnya kolaboratif dan hasilnya melebihi
-                        ekspektasi.
-                     </div>
-                     <div class="author">
-                        <div>
-                           <div class="name">— Andi Pratama</div>
-                           <div class="role">Founder, Kopi Nusantara</div>
-                        </div>
-                     </div>
-                  </div>
-
-                  <div class="testi-card reveal reveal-delay-2">
-                     <div class="quote">
-                        Tim Traivy sangat profesional dan cepat tanggap. Mereka
-                        benar-benar memahami kebutuhan brand kami dan memberikan
-                        solusi kreatif yang tepat.
-                     </div>
-                     <div class="author">
-                        <div>
-                           <div class="name">— Sari Dewi</div>
-                           <div class="role">Owner, Dewi Beauty</div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
+                <div class="section-head center reveal">
+                    <div class="eyebrow">Testimonial</div>
+                    <h2>What Our Clients Say</h2>
+                </div>
+                <div class="testi-grid">
+                    <div class="testi-card reveal reveal-delay-1">
+                        <div class="quote">Traivy Creation membantu kami menemukan identitas visual yang tepat. Prosesnya kolaboratif dan hasilnya melebihi ekspektasi.</div>
+                        <div class="author"><div><div class="name">— Andi Pratama</div><div class="role">Founder, Kopi Nusantara</div></div></div>
+                    </div>
+                    <div class="testi-card reveal reveal-delay-2">
+                        <div class="quote">Tim Traivy sangat profesional dan cepat tanggap. Mereka benar-benar memahami kebutuhan brand kami dan memberikan solusi kreatif yang tepat.</div>
+                        <div class="author"><div><div class="name">— Sari Dewi</div><div class="role">Owner, Dewi Beauty</div></div></div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== INSTAGRAM ===== -->
-         <section id="instagram">
+        <!-- ===== INSTAGRAM ===== -->
+        <section id="instagram">
             <div class="wrap">
-               <div class="section-head center reveal">
-                  <div class="eyebrow">Instagram</div>
-                  <h2>Follow The Creative Journey</h2>
-                  <p>
-                     Lihat proses dan karya terbaru kami di Instagram
-                     <strong>@TraivyCreation</strong>
-                  </p>
-               </div>
-
-               <div class="ig-grid reveal">
-                  <div class="ig-item">
-                     <span class="placeholder-text">✧</span>
-                  </div>
-                  <div class="ig-item">
-                     <span class="placeholder-text">✦</span>
-                  </div>
-                  <div class="ig-item">
-                     <span class="placeholder-text">◇</span>
-                  </div>
-                  <div class="ig-item">
-                     <span class="placeholder-text">◈</span>
-                  </div>
-               </div>
-
-               <div style="text-align: center; margin-top: 24px">
-                  <a
-                     class="btn btn-ghost"
-                     href="https://instagram.com/traivycreation"
-                     target="_blank"
-                     rel="noopener"
-                     >Lihat Instagram →</a
-                  >
-               </div>
+                <div class="section-head center reveal">
+                    <div class="eyebrow">Instagram</div>
+                    <h2>Follow The Creative Journey</h2>
+                    <p>Lihat proses dan karya terbaru kami di Instagram <strong>@TraivyCreation</strong></p>
+                </div>
+                <div class="ig-grid reveal">
+                    <div class="ig-item"><span class="placeholder-text">✧</span></div>
+                    <div class="ig-item"><span class="placeholder-text">✦</span></div>
+                    <div class="ig-item"><span class="placeholder-text">◇</span></div>
+                    <div class="ig-item"><span class="placeholder-text">◈</span></div>
+                </div>
+                <div style="text-align:center; margin-top:24px;">
+                    <a class="btn btn-ghost" href="https://instagram.com/traivycreation" target="_blank" rel="noopener">Lihat Instagram →</a>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== FAQ ===== -->
-         <section id="faq">
+        <!-- ===== FAQ ===== -->
+        <section id="faq">
             <div class="wrap">
-               <div class="section-head center reveal">
-                  <div class="eyebrow">FAQ</div>
-                  <h2>Pertanyaan yang sering ditanyakan</h2>
-               </div>
-
-               <div class="faq-list reveal">
-                  <div class="faq-item open">
-                     <div class="faq-q">
-                        Apa saja layanan Traivy Creation?
-                        <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Kami menyediakan layanan Branding &amp; Visual
-                           Identity, Graphic Design, Social Media, Video &amp;
-                           Content, Website &amp; Digital Presence, dan Creative
-                           Services sesuai kebutuhan.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="faq-item">
-                     <div class="faq-q">
-                        Apakah Traivy menerima project dari UMKM atau personal
-                        brand? <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Ya, kami terbuka untuk UMKM, brand baru, personal
-                           brand, hingga perusahaan yang ingin membangun atau
-                           memperkuat identitas visual dan kehadiran digitalnya.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="faq-item">
-                     <div class="faq-q">
-                        Bagaimana proses kerja dimulai?
-                        <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Proses dimulai dengan konsultasi untuk memahami
-                           kebutuhan dan tujuan brand. Setelah itu kami menyusun
-                           strategi, mengembangkan desain, melakukan review, dan
-                           menyerahkan hasil final.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="faq-item">
-                     <div class="faq-q">
-                        Berapa lama pengerjaan project?
-                        <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Durasi pengerjaan bervariasi tergantung kompleksitas
-                           project. Kami akan memberikan estimasi waktu setelah
-                           konsultasi awal.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="faq-item">
-                     <div class="faq-q">
-                        Apakah bisa request custom package?
-                        <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Tentu. Kami bisa menyesuaikan paket layanan sesuai
-                           dengan kebutuhan dan budget brand kamu.
-                        </p>
-                     </div>
-                  </div>
-                  <div class="faq-item">
-                     <div class="faq-q">
-                        Bagaimana cara memulai project?
-                        <span class="icon">+</span>
-                     </div>
-                     <div class="faq-a">
-                        <p>
-                           Kamu bisa langsung menghubungi kami melalui DM
-                           Instagram, email, atau mengisi form Project Brief di
-                           bawah. Tim kami akan merespons dalam 1x24 jam.
-                        </p>
-                     </div>
-                  </div>
-               </div>
+                <div class="section-head center reveal">
+                    <div class="eyebrow">FAQ</div>
+                    <h2>Pertanyaan yang sering ditanyakan</h2>
+                </div>
+                <div class="faq-list reveal">
+                    <div class="faq-item open">
+                        <div class="faq-q">Apa saja layanan Traivy Creation? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Kami menyediakan layanan Branding &amp; Visual Identity, Graphic Design, Social Media, Video &amp; Content, Website &amp; Digital Presence, dan Creative Services sesuai kebutuhan.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Apakah Traivy menerima project dari UMKM atau personal brand? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Ya, kami terbuka untuk UMKM, brand baru, personal brand, hingga perusahaan yang ingin membangun atau memperkuat identitas visual dan kehadiran digitalnya.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Bagaimana proses kerja dimulai? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Proses dimulai dengan konsultasi untuk memahami kebutuhan dan tujuan brand. Setelah itu kami menyusun strategi, mengembangkan desain, melakukan review, dan menyerahkan hasil final.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Berapa lama pengerjaan project? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Durasi pengerjaan bervariasi tergantung kompleksitas project. Kami akan memberikan estimasi waktu setelah konsultasi awal.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Apakah bisa request custom package? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Tentu. Kami bisa menyesuaikan paket layanan sesuai dengan kebutuhan dan budget brand kamu.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Bagaimana cara memulai project? <span class="icon">+</span></div>
+                        <div class="faq-a"><p>Kamu bisa langsung menghubungi kami melalui DM Instagram, email, atau mengisi form Project Brief di bawah. Tim kami akan merespons dalam 1x24 jam.</p></div>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== CTA: START A PROJECT ===== -->
-         <section id="start-project" style="padding-bottom: 40px">
+        <!-- ===== CTA ===== -->
+        <section id="start-project" style="padding-bottom:40px;">
             <div class="wrap">
-               <div class="cta-banner reveal">
-                  <div>
-                     <h2>Punya ide untuk brand kamu?</h2>
-                     <p>
-                        Mari ubah ide tersebut menjadi visual yang lebih kuat,
-                        konsisten, dan siap berkembang.
-                     </p>
-                  </div>
-                  <div class="btns">
-                     <a class="btn btn-primary" href="#kontak"
-                        >Mulai Project →</a
-                     >
-                     <a class="btn btn-ghost" href="#kontak"
-                        >Konsultasi Gratis</a
-                     >
-                  </div>
-               </div>
+                <div class="cta-banner reveal">
+                    <div>
+                        <h2>Punya ide untuk brand kamu?</h2>
+                        <p>Mari ubah ide tersebut menjadi visual yang lebih kuat, konsisten, dan siap berkembang.</p>
+                    </div>
+                    <div class="btns">
+                        <a class="btn btn-primary" href="#kontak">Mulai Project →</a>
+                        <a class="btn btn-ghost" href="#kontak">Konsultasi Gratis</a>
+                    </div>
+                </div>
             </div>
-         </section>
+        </section>
 
-         <!-- ===== PROJECT BRIEF FORM ===== -->
-         <section id="kontak" style="padding-top: 0">
+        <!-- ===== PROJECT BRIEF FORM ===== -->
+        <section id="kontak" style="padding-top:0;">
             <div class="wrap">
-               <div class="section-head reveal">
-                  <div class="eyebrow">Project Brief</div>
-                  <h2>Ceritakan project kamu</h2>
-                  <p>
-                     Isi form di bawah dan tim kami akan menghubungi Anda dalam
-                     1x24 jam.
-                  </p>
-               </div>
-
-               <div class="form-wrap reveal">
-                  <form
-                     id="briefForm"
-                     action="https://formspree.io/f/xeajvvgv"
-                     method="POST"
-                  >
-                     <div class="form-grid">
-                        <div class="form-group">
-                           <label for="nama">Nama Lengkap</label>
-                           <input
-                              type="text"
-                              id="nama"
-                              name="nama"
-                              placeholder="Nama Anda"
-                              required
-                           />
+                <div class="section-head reveal">
+                    <div class="eyebrow">Project Brief</div>
+                    <h2>Ceritakan project kamu</h2>
+                    <p>Isi form di bawah dan tim kami akan menghubungi Anda dalam 1x24 jam.</p>
+                </div>
+                <div class="form-wrap reveal">
+                    <form id="briefForm" action="https://formspree.io/f/xeajvvgv" method="POST">
+                        <div class="form-grid">
+                            <div class="form-group"><label for="nama">Nama Lengkap</label><input type="text" id="nama" name="nama" placeholder="Nama Anda" required /></div>
+                            <div class="form-group"><label for="brand">Nama Brand / Usaha</label><input type="text" id="brand" name="brand" placeholder="Nama brand Anda" /></div>
+                            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="email@domain.com" required /></div>
+                            <div class="form-group"><label for="wa">WhatsApp</label><input type="tel" id="wa" name="wa" placeholder="0812-3456-7890" required /></div>
+                            <div class="form-group"><label for="layanan">Jenis Layanan</label>
+                                <select id="layanan" name="layanan">
+                                    <option value="">Pilih layanan</option>
+                                    <option value="branding">Branding &amp; Visual Identity</option>
+                                    <option value="graphic">Graphic Design</option>
+                                    <option value="social">Social Media</option>
+                                    <option value="video">Video &amp; Content</option>
+                                    <option value="website">Website &amp; Digital Presence</option>
+                                    <option value="creative">Creative Services</option>
+                                    <option value="custom">Custom Package</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label for="budget">Budget Range</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Pilih budget</option>
+                                    <option value="under5">Di bawah Rp 5.000.000</option>
+                                    <option value="5-10">Rp 5.000.000 – Rp 10.000.000</option>
+                                    <option value="10-20">Rp 10.000.000 – Rp 20.000.000</option>
+                                    <option value="20-50">Rp 20.000.000 – Rp 50.000.000</option>
+                                    <option value="above50">Di atas Rp 50.000.000</option>
+                                </select>
+                            </div>
+                            <div class="form-group full"><label for="timeline">Timeline / Deadline</label><input type="text" id="timeline" name="timeline" placeholder="Misal: 2 minggu, 1 bulan" /></div>
+                            <div class="form-group full"><label for="cerita">Ceritakan project Anda</label><textarea id="cerita" name="cerita" placeholder="Deskripsikan kebutuhan, tujuan, dan visi brand Anda..." required></textarea></div>
                         </div>
-                        <div class="form-group">
-                           <label for="brand">Nama Brand / Usaha</label>
-                           <input
-                              type="text"
-                              id="brand"
-                              name="brand"
-                              placeholder="Nama brand Anda"
-                           />
+                        <input type="hidden" name="_subject" value="New Project Brief - Traivy Creation" />
+                        <div style="text-align:center; margin-top:24px;">
+                            <button type="submit" class="btn btn-primary" style="min-width:200px;">Kirim Project Brief →</button>
                         </div>
-                        <div class="form-group">
-                           <label for="email">Email</label>
-                           <input
-                              type="email"
-                              id="email"
-                              name="email"
-                              placeholder="email@domain.com"
-                              required
-                           />
-                        </div>
-                        <div class="form-group">
-                           <label for="wa">WhatsApp</label>
-                           <input
-                              type="tel"
-                              id="wa"
-                              name="wa"
-                              placeholder="0812-3456-7890"
-                              required
-                           />
-                        </div>
-                        <div class="form-group">
-                           <label for="layanan">Jenis Layanan</label>
-                           <select id="layanan" name="layanan">
-                              <option value="">Pilih layanan</option>
-                              <option value="branding">
-                                 Branding &amp; Visual Identity
-                              </option>
-                              <option value="graphic">Graphic Design</option>
-                              <option value="social">Social Media</option>
-                              <option value="video">Video &amp; Content</option>
-                              <option value="website">
-                                 Website &amp; Digital Presence
-                              </option>
-                              <option value="creative">
-                                 Creative Services
-                              </option>
-                              <option value="custom">Custom Package</option>
-                           </select>
-                        </div>
-                        <div class="form-group">
-                           <label for="budget">Budget Range</label>
-                           <select id="budget" name="budget">
-                              <option value="">Pilih budget</option>
-                              <option value="under5">
-                                 Di bawah Rp 5.000.000
-                              </option>
-                              <option value="5-10">
-                                 Rp 5.000.000 – Rp 10.000.000
-                              </option>
-                              <option value="10-20">
-                                 Rp 10.000.000 – Rp 20.000.000
-                              </option>
-                              <option value="20-50">
-                                 Rp 20.000.000 – Rp 50.000.000
-                              </option>
-                              <option value="above50">
-                                 Di atas Rp 50.000.000
-                              </option>
-                           </select>
-                        </div>
-                        <div class="form-group full">
-                           <label for="timeline">Timeline / Deadline</label>
-                           <input
-                              type="text"
-                              id="timeline"
-                              name="timeline"
-                              placeholder="Misal: 2 minggu, 1 bulan"
-                           />
-                        </div>
-                        <div class="form-group full">
-                           <label for="cerita">Ceritakan project Anda</label>
-                           <textarea
-                              id="cerita"
-                              name="cerita"
-                              placeholder="Deskripsikan kebutuhan, tujuan, dan visi brand Anda..."
-                              required
-                           ></textarea>
-                        </div>
-                     </div>
-                     <input
-                        type="hidden"
-                        name="_subject"
-                        value="New Project Brief - Traivy Creation"
-                     />
-                     <div style="text-align: center; margin-top: 24px">
-                        <button
-                           type="submit"
-                           class="btn btn-primary"
-                           style="min-width: 200px"
-                        >
-                           Kirim Project Brief →
-                        </button>
-                     </div>
-                     <p class="form-note">
-                        Kami akan menghubungi Anda setelah menerima brief. Data
-                        Anda aman dan tidak akan dibagikan.
-                     </p>
-                  </form>
-               </div>
+                        <p class="form-note">Kami akan menghubungi Anda setelah menerima brief. Data Anda aman dan tidak akan dibagikan.</p>
+                    </form>
+                </div>
             </div>
-         </section>
-      </main>
+        </section>
+    </main>
 
-      <!-- ===== FOOTER ===== -->
-      <footer>
-         <div class="wrap">
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="wrap">
             <div class="footer-top">
-               <div class="footer-brand">
-                  <a href="#top" class="logo-wrapper">
-                     <img
-                        src="logo-traivy.png"
-                        alt="Traivy Creation Logo"
-                        class="logo-img"
-                     />
-                     <span class="logo-text">Traivy<span> Creation</span></span>
-                  </a>
-                  <p class="tagline">
-                     Building identities that deserve to be seen.
-                  </p>
-                  <p>
-                     Creative Digital Agency — membantu brand tampil lebih
-                     profesional, konsisten, dan berani terlihat melalui desain
-                     dan solusi digital yang strategis.
-                  </p>
-               </div>
-
-               <div class="footer-links">
-                  <div>
-                     <h4>Navigasi</h4>
-                     <ul>
-                        <li><a href="#layanan">Layanan</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#tentang">Tentang</a></li>
-                        <li><a href="#proses">Proses</a></li>
-                        <li><a href="#faq">FAQ</a></li>
-                     </ul>
-                  </div>
-                  <div>
-                     <h4>Kontak</h4>
-                     <ul>
-                        <li>
-                           <a
-                              href="https://instagram.com/traivycreation"
-                              target="_blank"
-                              rel="noopener"
-                              >@traivycreation</a
-                           >
-                        </li>
-                        <li>
-                           <a href="mailto:hello@traivycreation.com"
-                              >hello@traivycreation.com</a
-                           >
-                        </li>
-                        <li><a href="#kontak">Project Brief</a></li>
-                     </ul>
-                  </div>
-               </div>
+                <div class="footer-brand">
+                    <a href="#top" class="logo-wrapper">
+                        <img src="logo-traivy.png" alt="Traivy Creation" class="logo-img" />
+                        <span class="logo-text">Traivy<span> Creation</span></span>
+                    </a>
+                    <p class="tagline">Building identities that deserve to be seen.</p>
+                    <p>Creative Digital Agency — membantu brand tampil lebih profesional, konsisten, dan berani terlihat melalui desain dan solusi digital yang strategis.</p>
+                </div>
+                <div class="footer-links">
+                    <div>
+                        <h4>Navigasi</h4>
+                        <ul>
+                            <li><a href="#layanan">Layanan</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#tentang">Tentang</a></li>
+                            <li><a href="#proses">Proses</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Kontak</h4>
+                        <ul>
+                            <li><a href="https://instagram.com/traivycreation" target="_blank" rel="noopener">@traivycreation</a></li>
+                            <li><a href="mailto:hello@traivycreation.com">hello@traivycreation.com</a></li>
+                            <li><a href="#kontak">Project Brief</a></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-
             <div class="footer-bottom">
-               <span>© 2026 Traivy Creation. All rights reserved.</span>
-               <div class="footer-social">
-                  <a
-                     href="https://instagram.com/traivycreation"
-                     target="_blank"
-                     rel="noopener"
-                     >Instagram</a
-                  >
-                  <a href="mailto:hello@traivycreation.com">Email</a>
-                  <a href="#kontak">Brief</a>
-               </div>
+                <span>© 2026 Traivy Creation. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="https://instagram.com/traivycreation" target="_blank" rel="noopener">Instagram</a>
+                    <a href="mailto:hello@traivycreation.com">Email</a>
+                    <a href="#kontak">Brief</a>
+                </div>
             </div>
-         </div>
-      </footer>
+        </div>
+    </footer>
 
-      <!-- ===== SCRIPTS ===== -->
-      <script>
-         // ---- MOBILE MENU ----
-         const menuToggle = document.querySelector(".menu-toggle");
-         const navLinks = document.querySelector(".nav-links");
-         menuToggle.addEventListener("click", function () {
-            const isOpen = navLinks.style.display === "flex";
-            navLinks.style.cssText = isOpen
-               ? ""
-               : "display:flex; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0; background:var(--bg); padding:16px 28px; border-bottom:1px solid var(--card-border); box-shadow:0 20px 40px rgba(0,0,0,0.3);";
-            if (!isOpen) {
-               navLinks
-                  .querySelectorAll("a")
-                  .forEach((a) => (a.style.padding = "12px 0"));
-               navLinks
-                  .querySelectorAll("a")
-                  .forEach(
-                     (a) =>
-                        (a.style.borderBottom = "1px solid var(--card-border)"),
-                  );
-               navLinks
-                  .querySelectorAll("a:last-child")
-                  .forEach((a) => (a.style.borderBottom = "none"));
-            }
-         });
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // ---- MOBILE MENU ----
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        menuToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('mobile-open');
+            menuToggle.textContent = navLinks.classList.contains('mobile-open') ? '✕' : '☰';
+        });
 
-         // ---- THEME TOGGLE ----
-         const themeToggle = document.getElementById("themeToggle");
-         const htmlEl = document.documentElement;
-         const themeColorMeta = document.querySelector(
-            'meta[name="theme-color"]',
-         );
-
-         themeToggle.addEventListener("click", function () {
-            const current =
-               htmlEl.getAttribute("data-theme") === "light" ? "light" : "dark";
-            const next = current === "light" ? "dark" : "light";
-            htmlEl.setAttribute("data-theme", next);
-            localStorage.setItem("traivy-theme", next);
+        // ---- THEME TOGGLE ----
+        const themeToggle = document.getElementById('themeToggle');
+        const htmlEl = document.documentElement;
+        const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+        themeToggle.addEventListener('click', function() {
+            const current = htmlEl.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            const next = current === 'light' ? 'dark' : 'light';
+            htmlEl.setAttribute('data-theme', next);
+            localStorage.setItem('traivy-theme', next);
             if (themeColorMeta) {
-               themeColorMeta.setAttribute(
-                  "content",
-                  next === "light" ? "#f6f5fb" : "#0a0a1f",
-               );
+                themeColorMeta.setAttribute('content', next === 'light' ? '#f6f5fb' : '#0a0a1f');
             }
-         });
+        });
 
-         // ---- FAQ ACCORDION ----
-         document.querySelectorAll(".faq-item").forEach(function (item) {
-            const q = item.querySelector(".faq-q");
-            q.addEventListener("click", function () {
-               const wasOpen = item.classList.contains("open");
-               document.querySelectorAll(".faq-item").forEach(function (i) {
-                  i.classList.remove("open");
-               });
-               if (!wasOpen) item.classList.add("open");
+        // ---- FAQ ACCORDION ----
+        document.querySelectorAll('.faq-item').forEach(function(item) {
+            const q = item.querySelector('.faq-q');
+            q.addEventListener('click', function() {
+                const wasOpen = item.classList.contains('open');
+                document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+                if (!wasOpen) item.classList.add('open');
             });
-         });
+        });
 
-         // ---- SCROLL REVEAL ----
-         const revealEls = document.querySelectorAll(".reveal");
-         if ("IntersectionObserver" in window) {
-            const io = new IntersectionObserver(
-               function (entries) {
-                  entries.forEach(function (e) {
-                     if (e.isIntersecting) {
-                        e.target.classList.add("is-visible");
+        // ---- SCROLL REVEAL ----
+        const revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver(function(entries) {
+                entries.forEach(function(e) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('is-visible');
                         io.unobserve(e.target);
-                     }
-                  });
-               },
-               { threshold: 0.12, rootMargin: "0px 0px -30px 0px" },
-            );
-            revealEls.forEach(function (el) {
-               io.observe(el);
-            });
-         } else {
-            revealEls.forEach(function (el) {
-               el.classList.add("is-visible");
-            });
-         }
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+            revealEls.forEach(function(el) { io.observe(el); });
+        } else {
+            revealEls.forEach(function(el) { el.classList.add('is-visible'); });
+        }
 
-         // ---- SMOOTH SCROLL FOR NAV LINKS (optional) ----
-         document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-            anchor.addEventListener("click", function (e) {
-               const target = document.querySelector(this.getAttribute("href"));
-               if (target) {
-                  e.preventDefault();
-                  const offset = 80;
-                  const top =
-                     target.getBoundingClientRect().top +
-                     window.scrollY -
-                     offset;
-                  window.scrollTo({ top: top, behavior: "smooth" });
-                  // close mobile menu
-                  if (navLinks.style.display === "flex") {
-                     navLinks.style.cssText = "";
-                  }
-               }
+        // ---- SMOOTH SCROLL ----
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    const offset = 80;
+                    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
+                    if (navLinks.classList.contains('mobile-open')) {
+                        navLinks.classList.remove('mobile-open');
+                        menuToggle.textContent = '☰';
+                    }
+                }
             });
-         });
-      </script>
-   </body>
+        });
+    </script>
+
+</body>
 </html>
