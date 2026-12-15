@@ -16,7 +16,7 @@ window.KARYA = [
     "title": "MPLS SKATUMA",
     "kategori": "Branding",
     "caption": "",
-    "video": "videos/finish.mp4"
+    "video": "video/finish.mp4"
   },
   {
     "id": "social-media-campaign",
